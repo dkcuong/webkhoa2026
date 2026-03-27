@@ -1,0 +1,1339 @@
+id	Tong quan
+1	"Chuyên nghiệp cho Doanh Nghiệp, Hotel, Nhà hàng, phòng Game - Hỗ trợ Wi-Fi Marketing.
+2 cổng WAN Gigabit (WAN 2 cho phép chuyển đổi thành LAN 5), RJ-45.
+4 cổng LAN Gigabit, RJ-45. 2 cổng USB cho phép kết nối USB 3G/4G, Printer,...
+Dual-WAN Load Balance/Failover, hỗ trợ đường truyền đa dịch vụ (IPTV, Interne, VoIP...)
+50.000 NAT Session, Throughtput: 500Mbps, chịu tải 120 user. Hỗ trợ triển khai dịch vụ cao cấp: Static IP, PPOE, PPTP/L2TP, DHCP…
+VPN 50 kênh (PPTP, L2TP, IPSec(IKEv1, IKEv2), SSL), VPN Trunking (LoadBalancing/Backup), VPN qua 3G/4G.
+Kiểm soát và quản lý băng thông giúp giúp tối ưu đường ruyền Internet.
+Firewall SPI dựa trên đối tượng, quản lý nội dung (CSM).
+Tích hợp Wi-Fi Marketing từ các nhà phát triển hàng đầu như Meganet, VNWIFI, Nextify...
+Quản lý VPN tập trung CVM (8 site Router), quản lý tập trung Access Point APM (20 Access Point), quản lý tập trung Switch SWM (10 Switch).
+Cho phép quản lý từ xa qua Cloud VigorACS 2."
+2	"Router VPN Wan kép chuyên nghiệp cho Doanh Nghiệp/ Nhà Hàng / Khách Sạn chịu tải 150 user- Hỗ trợ WiFi Marketing.
+
+2 cổng Wan Gigabit RJ45 (Wan 2 chuyển đổi từ port LAN 6) 
+5 cổng Lan Gigabit, hỗ trợ VLAN tag 802.1q chia 16 VLAN (8 Subnet)
+2 cổng USB kết nối USB 3G/4G, Printer,...
+NAT Session: 60.000 / NAT Throughput: 1.8 Gbps (Dual Wan), chịu tải 150 user
+Cân bằng tải (cộng gộp băng thông) hoặc dự phòng các đường truyền internet (Loadbalance/ Failover
+Hỗ trợ triển khai dịch vụ cao cấp: Static IP, PPOE, PPTP/L2TP, DHCP…
+Hỗ trợ các dịch vụ: Leasedline, L2VPN, L3VPN, MetroNET... trên sub interface (NAT hoặc Routing)
+Hỗ trợ đường truyền đa dịch vụ (IPTV, Internet, VoIP,...)
+VPN Server 50 kênh (PPTP, L2TP, IPSec(IKEv1, IKEv2), SSL), Open VPN + SSL VPN: 25
+IPsec VPN Performnace: 290Mbps / SSL VPN Performance: 120Mbps
+Kiểm soát và quản lý băng thông giúp tối ưu hóa đường truyền internet
+Firewall mạnh mẽ, linh hoạt, quản trị phân quyền truy cập Internet (IP/MAC Address, Port Service, URL/Web content filter, schedule...), Firewall SPI dựa trên đối tượng, quản lý nội dung (CSM).
+Web portal: Hiện trang quảng cáo khi khách hàng kết nối internet
+Tích hợp Wi-Fi Marketing từ các nhà phát triển hàng đầu như Meganet, VNWIFI, Nextify...
+DrayDDNS tên miền động miễn phí của DrayTek
+Quản lý tập trung VPN cho 8 site Router Vigor khác qua Internet (CVM)
+Quản lý tập trung cho 20 Access Point (APM), 10 Switch (SWM)
+Quản lý tập trung Vigor2927 bằng phần mềm DrayTek VigorACS 2 hoặc cloud DrayTek Free
+ "
+3	"Vigor3220 High Throughput Enterprise 4 WAN VPN Router - VPN Router cân bằng tải 4 Wan chuyên nghiệp cho Doanh Nghiệp / Hotel / phòng Game - Hỗ trợ Wi-Fi Marketing
+- WAN 1 -WAN 4: Gigabit RJ45
+- WAN 5 x USB 3.0 gắn 3.5G/4G (LTE) USB modem
+- LAN: 1 port Gigabit, Hỗ trợ VLAN 802.1q chia 8 VLAN (8 Subnet).
+- 1 port USB 2.0 kết nối ổ cứng lưu trữ
+- DMZ: 1 port Gigabit 
+- NAT Session: 80.000 / NAT Throughput: 900Mbps (Static, PPPoE), chịu tải 200 ~ 300 user
+- Cân bằng tải (cộng gộp băng thông) hoặc dự phòng các đường truyền internet (Loadbalance/ Failover)
+- Triển khai các dịch vụ: Leasedline, L2VPN, L3VPN, MetroNET,...trên sub interface (NAT hoặc Routing)
+- VPN Server 200 kênh (PPTP, L2TP, IPSec, SSL); VPN Trunking (LoadBalance / Backup); VPN qua 3G/4G
+- VPN Throughput: 200Mbps
+- Kiểm soát và quản lý băng thông giúp tối ưu hóa đường truyền internet
+- Web Portal: Hiện trang quảng cáo khi khách hàng kết nối internet
+- Firewall mạnh mẽ, linh hoạt (IP/MAC Address, Port Service, URL/Web content filter, schedule,...)
+- Quản lý theo user name / password; Hỗ trợ chứng thực qua máy chủ Radius/LDAP
+- DrayDDNS tên miền động miễn phí của DrayTek
+- Quản lý tập trung kết nối VPN cho 8 site Router Vigor khác qua Internet (CVM)
+- Quản lý tập trung cho 30 Access Point (APM), 10 Switch DrayTek (SWM)
+- Quản lý tập trung Vigor3220 bằng phần mềm DrayTek VigorACS 2 hoặc cloud DrayTek Free"
+4	"Vigor2962 High Performance Enterprise Dual-WAN VPN Router  - Router VPN hiệu năng cao dành cho Doanh nghiệp, Hotel, Resort ... Hỗ trợ WiFi Marketing
+4 cổng WAN/LAN Switchable (chuyển đổi WAN/LAN linh hoạt và cho phép chạy đối đa 2 WAN đồng thời):
+- 1 port 2.5 Gigabit WAN, RJ-45
+- 1 port Gigabit WAN RJ45 / SFP Combo
+- 2 port Gigabit WAN / LAN RJ45 thay đổi linh hoạt
+LAN
+- 2 port LAN Gigabit RJ-45
+- 2 port USB dùng kết nối thiết bị lưu trữ 
+- Multi-WAN Load Balancing & Failover, hỗ trợ đường truyền đa dịch vụ (IPTV, Internet, VoIP...).
+- NAT Session: 300.000, NAT Throughtput: 2.2Gb/s với khả năng chịu tải lên đến 300 user
+- Hỗ trợ triển khai nhiều dịch vụ cao cấp: Leased line, L2VPN, L3VPN, MetroNET, Static IP, PPOE, PPTP/L2TP, DHCP
+- VLAN Tag 802.1q Hỗ trợ chia 20 lớp mạng khác nhau, DMZ LAN, IP routed LAN.
+- VPN server 200 kênh đồng thời, IPSec (IKEv1, IKEv2, XAuth), trong đó có 50 kênh OpenVPN, SSL VPN...., VPN Trunking (Load balancing/Backup).
+- Tích hợp Wi-Fi Marketing từ các nhà phát triển hàng đầu như Meganet, VNWIFI, Nextify...
+- Kiểm soát và quản lý băng thông tối ưu đường truyền Internet, chế độ Hight-Availability.
+- Firewall mạnh mẽ, linh hoạt (IP/MAC Address, Port Service, URL/Web Content Filter...), Firewall SPI dựa trên đối tượng, quản lý nội dung (CSM).
+- DrayDDNS tên miền động miễn phí của DrayTek
+- Quản lý tập trung cho 50 Access Point (APM), 30 Switch (SWM)
+- Quản lý tập trung Vigor2962 bằng phần mềm DrayTek VigorACS 2 hoặc Cloud DrayTek Free"
+5	"Vigor1000B 10G High-Performance Enterprise Load Balancing Security Router - Router cân bằng tải hiệu năng cao dành cho Doanh nghiệp lớn, Hotel, Resort ... Hỗ trợ WiFi Marketing
+- 2 port 10 Gigabit WAN / LAN slot SFP+ (cho phép chuyển đổi WAN/LAN linh hoạt).
+- 4 port Gigabit WAN / LAN, RJ45 (cho phép chuyển đổi WAN/LAN linh hoạt).
+- 4 port Gigabit LAN (Ethernet 10/100/1000Mbps)
+- 2 port USB
+- 1 port console
+ Multi-WAN Load Balancing and Failover, hỗ trợ đường truyền đa dịch vụ (IPTV, Internet, VoIP...).
+- NAT Session: 1.000.000, NAT Throughtput: 9.4Gb/s với khả năng chịu tải lên đến 500 user
+- Hỗ trợ triển khai nhiều dịch vụ: Leased line, L2VPN, L3VPN, MetroNET…
+- Hỗ trợ chia 100 lớp mạng khác nhau (801.2q VLAN Tag), DMZ LAN, IP routed LAN.
+- VPN server 2 kênh (OpenVPN, IPSec (IKEv2, XAuth), 2 kênh VPN SSL....), VPN Trunking (Load balancing/Backup)
+- Web Portal: Hiện trang quảng cáo khi khách hàng kết nối internet
+- Tích hợp Wi-Fi Marketing từ các nhà phát triển hàng đầu như Meganet, VNWIFI, Nextify...
+- Kiểm soát và quản lý băng thông tối ưu đường truyền Internet, chế độ Hight-Availability
+- Firewall mạnh mẽ, linh hoạt (IP/MAC Address, Port Service,URL/Web Content Filter...).
+- DrayDDNS tên miền động miễn phí của DrayTek
+- Quản lý tập trung cho 50 Access Point DrayTek (APM), 30 Switch (SWM)
+- Quản lý tập trung Vigor1000B bằng phần mềm DrayTek VigorACS 2 hoặc Cloud DrayTek Free"
+6	"Vigor3910 10G High-Performance Enterprise Load-Balancing VPN Router - Router VPN cân bằng tải hiệu năng cao dành cho Doanh nghiệp lớn, Hotel, Resort ... Hỗ trợ WiFi Marketing
+- 2 port 10 Gigabit WAN / LAN slot SFP+ (cho phép chuyển đổi WAN/LAN linh hoạt).
+- 2 port 2.5 Gigabit WAN / LAN, RJ45 (cho phép chuyển đổi WAN/LAN linh hoạt).
+- 4 port Gigabit LAN/WAN, RJ45 (P5-P8).
+- 4 port Gigabit LAN (Ethernet 10/100/1000Mbps), RJ45 (P9 ~ P12). 
+- 2 port USB
+ Multi-WAN Load Balancing and Failover, hỗ trợ đường truyền đa dịch vụ (IPTV, Internet, VoIP...).
+- NAT Session: 1.000.000, NAT Throughtput: 8.5Gb/s với khả năng chịu tải lên đến 500+ user
+- Hỗ trợ triển khai nhiều dịch vụ: Leased line, L2VPN, L3VPN, MetroNET…
+- Hỗ trợ chia 50 lớp mạng khác nhau (801.2q VLAN Tag), DMZ LAN, IP routed LAN.
+- VPN server 500 kênh (OpenVPN, IPSec(IKEv1, IKEv2, XAuth), 200 kênh VPN SSL....), VPN Trunking (Load balancing/Backup)
+- Web Portal: Hiện trang quảng cáo khi khách hàng kết nối internet
+- Tích hợp Wi-Fi Marketing từ các nhà phát triển hàng đầu như Meganet, VNWIFI, Nextify...
+- Kiểm soát và quản lý băng thông tối ưu đường truyền Internet, chế độ Hight-Availability
+- Firewall mạnh mẽ, linh hoạt (IP/MAC Address, Port Service,URL/Web Content Filter...).
+- DrayDDNS tên miền động miễn phí của DrayTek
+- Quản lý tập trung cho 50 Access Point DrayTek (APM), 30 Switch (SWM)
+- Quản lý tập trung Vigor3910 bằng phần mềm DrayTek VigorACS 2 hoặc Cloud DrayTek Free"
+7	"VigorSwitch G1282 - 24 Port Gigabit WebSmart Switch with 4 Gigabit Lan/SFP combo uplink
+- 24 port LAN Gigabit port
+- 4 port combo LAN Gigabit + slot SFP quang Gigabit
+- Hỗ trợ chia VLAN với chuẩn 802.1q, Port based VLAN, VoIP VLAN
+- Tính năng LACP giúp gộp băng thông đường truyền
+- Tính năng Spanning Tree giúp tăng cường độ ổn định hệ thống
+- IGMP Snooping, QoS tối ưu cho dịch vụ âm thanh và video
+- Tính năng Storm Control, DoS Attack Prevention
+- Cấu hình bằng giao diện web và dòng lệnh
+- Quản lý tập trung bằng SWM tích hợp trên Router DrayTek / phần mềm VigorConnect (miễn phí), hoặc phần mềm VigorACS2 (phí hằng năm) hoặc cloud DrayTek Free"
+8	"VigorSwitch G2280X - 24 Port Gigabit L2+ Managed Switch with 4 slot SFP+ 10 Gigabit uplink
+- 24 port LAN Gigabit; 4 port Gigabit & 10 Gigabit SFP+ slot.
+- Hỗ trợ chia VLAN với chuẩn 802.1q, Port based VLAN, MAC based VLAN, Protocol-based VLAN, VoIP VLAN, Surveillance VLAN, VLAN Management Q-in-Q basic, Port Isolation.
+- Tính năng LACP giúp gộp băng thông đường truyền (8 group, mỗi group tối đa 8 port).
+- Có các tính năng Layer 3 như: DHCP server/ Static Route/ VLAN route.
+- Tính năng Spanning Tree, Loop detection giúp tăng cường độ ổn định hệ thống.
+- IGMP snooping, QoS tối ưu cho dịch vụ âm thanh và video.
+- DHCP snooping chống giả mạo DHCP server.
+- ACL, Port security, IP Source Guard, ARP Inspection, DoS, Jumbo Frame.
+- Cấu hình bằng giao diện web và dòng lệnh
+- Quản lý tập trung bằng SWM tích hợp trên Router DrayTek / phần mềm VigorConnect (miễn phí), hoặc phần mềm VigorACS2 (phí hằng năm) hoặc cloud DrayTek Free"
+9	"VigorSwitch P2100 - 8 Port Gigabit PoE Smart Lite Managed Switch with 2 slot SFP uplink
+- 8 port LAN Gigabit PoE 802.3af/at
+- 2 slot SFP quang Gigabit dùng uplink 
+- Tính năng tự động phân bổ năng lượng (Dynamic Power Budget Distribution) 
+- Tắt/mở PoE cho từng port qua diện Web 
+- Hỗ trợ chia VLAN 802.1q, Port based VLAN 
+- Tính năng LACP giúp gộp băng thông đường truyền 
+- IGMP snooping, QoS tối ưu cho dịch vụ âm thanh và video 
+- Tính năng Storm Control 
+-- Tổng công suất nguồn cấp PoE: 140W
+- Cấu hình bằng giao diện web và dòng lệnh 
+- Quản lý tập trung bằng SWM tích hợp trên Router DrayTek / phần mềm VigorConnect (miễn phí), hoặc phần mềm VigorACS2 (phí hằng năm) hoặc cloud DrayTek Free"
+10	"VigorSwitch G1080 - 8 port Gigabit Smart switch
+- 8 port LAN Gigabit
+- Hỗ trợ chia VLAN 802.1q, Port based VLAN (tối đa 8 VLAN)
+- Tính năng LACP giúp gộp băng thông đường truyền trên port 7 và 8
+- IGMP snooping, QoS tối ưu cho dịch vụ âm thanh và video
+- Tiết kiệm điện theo chuẩn 802.3az Energy Efficient Ethernet
+- Tính năng Storm Control
+- Cấu hình bằng giao diện web
+- Quản lý tập trung bằng SWM tích hợp trên Router DrayTek"
+11	"Thiết bị phát sóng WiFi 6  RUIJIE RG-EW1800GXPRO
+- Tốc độ tối đa lên đến 1800Mbps
+- 4 Ăng ten phát đa hướng
+- Hỗ trợ 2 băng tần 2.4GHz và 5GHz chuẩn 802.11a/b/g/n/ac/ax Wave2, MU-MIMO
+- Công nghệ Wifi 6
+- Thiết bị được trang bị 4 bộ khếch đại tín hiệu (FEM) hiệu hiệu suất cao cho phép phát tín hiệu xuyên tường tốt hơn
+- Số lượng người dùng truy cập tối đa lên đến 128 (truy cập đồng thời đề xuất là 48+)
+- 1 cổng 10/100/1000M WAN (Auto MDI/MDIX), 4 cổng 10/100/1000M LAN (Auto MDI/MDIX)
+Tính năng bảo mật:
++ WPA-PSK/WPA2-PSK
++ ARP protection: IP/MAC binding
++ SSID hiding
++ Preventing rogue devices (Blacklist/whitelist)
++ Kiểm soát truy cập
+- Hỗ trợ dịch vụ Ruijie Cloud miễn phí cho phép cài đặt nhanh, quản lý giám sát và bảo trì từ xa
+- Hỗ trợ Mesh tối đa đến 5 bộ thiết bị
+- Hỗ trợ Roamming Layer 2
+- Tính năng Parent control cho phép kiểm soát truy cập: web-block-list, giới hạn thời gian, …"
+12	"Bộ phát Wifi  RUIJIE REYEE RG-RAP2200(E)
+Tốc độ lên đến 1267Mbps
+Hỗ trợ 2 băng tần 2.4GHz và 5GHz chuẩn 802.11a/b/g/n/ac Wave1/Wave2, MU-MIMO
+Hỗ trợ tối đa 110 người dùng | 8 SSID
+Số lượng người dùng truy cập đồng thời đề xuất là 40+""
+1 cổng 10/100/1000M Ethernet LAN, 1 cổng 10/100/1000M Uplink (hỗ trợ nguồn cấp PoE)
+Hỗ trợ nguồn 802.3af (15.4W) hoặc 802.3at (30W) PoE
+Hỗ trợ nguồn DC 12V 1.5A""
+Hỗ trợ dịch vụ Ruijie Cloud miễn phí cho phép cài đặt nhanh, quản lý giám sát và bảo trì từ xa
+Dòng sản phẩm phù hợp sử dụng cho khách sạn, cửa hàng, cà phê, văn phòng vừa & nhỏ.
+Hỗ trợ Roamming Layer 2, Layer 3
+Thiết bị đã bao gồm chân đế gắn tường (Mount-kit)
+Quy cách lắp đặt: gắn trần hoặc tường
+Thiết bị chưa bao gồm nguồn"
+13	"8 10/100/1000 ports
+Desktop (not rack-mountable)
+
+- Switching capacity in gigabits per second (Gbps): 16 Gbps
+- Head-of-Line (HOL) blocking: HOL blocking prevention
+- MAC table: 2K addresses for CBS110-5T-D; 8K addresses for all other models
+- Jumbo frame: 9216 bytes
+- Quality of Service (QoS): 802.1p priority based, 4 hardware queues, priority queuing and Weighted Round-Robin (WRR)
+- Loop detection: Helps discover loops in the network to avoid broadcast storms
+- Cable diagnostics: Quickly identify and troubleshoot network cable faults and/or shorts
+- Media-dependent interface: Automatic Media Dependent Interface (MDI) and MDI crossover (MDI-X)
+- Standards: IEEE 802.3 10BASE-T Ethernet, IEEE 802.3u 100BASE-TX Fast Ethernet, IEEE 802.3ab; 1000BASE-T Gigabit Ethernet, IEEE 802.3z Gigabit Ethernet, IEEE 802.3x Flow Control, 802.1p ; priority, Energy Efficient Ethernet, 802.3af, Power over Ethernet
+- Mounting options Desktop, wall-mount or rack mount
+- Unit dimensions: 160 x 104 x 30 mm
+- Unit weight: 0.43 k
+- System powerconsumption: 110V=4.09W; 220V=4.13W
+- Package contents
+● Cisco Business 110 Series switch
+● Power cord or adapter
+● Quick start guide
+● Mounting kit"
+14	"24 10/100/1000 ports
+2 Gigabit SFP (combo with 2 10/100/1000 ports)
+Rack-mountable
+
+- Flash 16 MB for CBS110-16T, CBS110-16PP; 8 MB for CBS110-24T, CBS110-24PP
+- CPU:  400 MHz ARM for CBS110-16T, CBS110-16PP, CBS110-24T, CBS110-24PP
+- CPU memory 128 MB for CBS110-16T, CBS110-16PP; 64 MB for CBS110-24T, CBS110-24PP
+- Switching capacity in gigabits per second (Gbps): 16 Gbps
+- Head-of-Line (HOL) blocking: HOL blocking prevention
+- MAC table: 2K addresses for CBS110-5T-D; 8K addresses for all other models
+- Jumbo frame: 9216 bytes
+- Quality of Service (QoS): 802.1p priority based, 4 hardware queues, priority queuing and Weighted Round-Robin (WRR)
+- Loop detection: Helps discover loops in the network to avoid broadcast storms
+- Cable diagnostics: Quickly identify and troubleshoot network cable faults and/or shorts
+- Media-dependent interface: Automatic Media Dependent Interface (MDI) and MDI crossover (MDI-X)
+- Standards: IEEE 802.3 10BASE-T Ethernet, IEEE 802.3u 100BASE-TX Fast Ethernet, IEEE 802.3ab; 1000BASE-T Gigabit Ethernet, IEEE 802.3z Gigabit Ethernet, IEEE 802.3x Flow Control, 802.1p ; priority, Energy Efficient Ethernet, 802.3af, Power over Ethernet
+- Mounting options Desktop, wall-mount or rack mount
+- Unit dimensions: 160 x 104 x 30 mm
+- Unit weight: 0.43 k
+- System powerconsumption: 110V=4.09W; 220V=4.13W
+- Package contents
+● Cisco Business 110 Series switch
+● Power cord or adapter
+● Quick start guide
+● Mounting kit"
+15	"8 10/100/1000 ports
+2 Gigabit copper/SFP combo ports
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 20 Gbps
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 268 x 185 x 44 mm
+- Unit weight: 1.39kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+16	"16 10/100/1000 ports
+2 Gigabit SFP
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 36 Gbps
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 268 x 272 x 44 mm
+- Unit weight: 1.78kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+17	"24 10/100/1000 ports
+4 Gigabit SFP
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 56 Gbps
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 445 x 240 x 44 mm 
+- Unit weight: 2.63kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+18	"48 10/100/1000 ports
+4 Gigabit SFP
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 104 Gbps
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 445 x 288 x 44 mm 
+- Unit weight: 3.95 kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+19	"8 10/100/1000 PoE+ ports with 67W power budget
+2 Gigabit copper/SFP combo ports
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 20 Gbps
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 268 x 185 x 44 mm  
+- Unit weight: 1.53 kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+20	"24 10/100/1000 PoE+ ports with 195W power budget
+4 Gigabit SFP
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 56 Gbps
+- Power consumption(with PoE): 110V=239.7W; 220V=236.4W
+- Power dedicated to PoE : 195W
+
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 445 x 299 x 44 mm
+- Unit weight: 3.53 kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+21	"24 10/100/1000 ports
+4 10 Gigabit SFP+
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 128 Gbps
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 445 x 240 x 44 mm
+- Unit weight: 2.78 kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+22	"48 x 10/100/1000 ports
+4 x 10 Gigabit SFP+
+Rack-mountable
+
+- Jumbo frames Frame: sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 8K addresses
+- Switching capacity in gigabits per second (Gbps): 176 Gbps
+Layer 2 switching
+- Spanning Tree Protocol (STP):
+. Standard 802.1d spanning tree support
+. Fast convergence using 802.1w (Rapid Spanning Tree Protocol [RSTP]), enabled by default
+. Multiple spanning tree instances using 802.1s (MSTP); 8 instances are supported
+. Per-VLAN Spanning Tree Plus (PVST+); 126 instances are supported
+. Rapid PVST+ (RPVST+); 126 instances are supported
+- Port grouping/link aggregation:
+Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 4 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad Link Aggregation Group (LAG)
+- VLAN: 
+. Support for up to 255 active VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs
+. Management VLAN
+. Guest VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers networkwide zero-touch deployment of voice endpoints and call control devices
+- Generic VLAN Registration Protocol (GVRP) and Generic Attribute Registration Protocol (GARP): Protocols for automatically propagating and configuring VLANs in a bridged domain
+- IGMP (versions 1, 2, and 3) snooping: Internet Group Management Protocol (IGMP) limits bandwidth-intensive multicast traffic to only the requesters; supports 255 multicast groups (source-specific multicasting is also supported)
+- IGMP querier : Used to support a Layer 2 multicast domain of snooping switches in the absence of a multicast router
+- HOL blocking: Head-of-Line (HOL) blocking prevention
+- Loopback detection: Provides protection against loops by transmitting loop protocol packets out of ports on which loop protection has been enabled. It operates independently of STP
+- Unit dimensions: 445 x 288 x 44 mm 
+- Unit weight: 3.95 kg
+- Package contents
+● Cisco Business 250 Series Smart Switch
+● Power cord (power adapter for 8-port SKUs)
+● Mounting kit
+● Quick Start Guide"
+23	"24 10/100/1000 ports
+4 Gigabit SFP
+Rack-mountable
+
+- Jumbo frames: Frame sizes up to 9K bytes. The default MTU is 2K bytes
+- MAC table: 16K addresses
+- Switching Capacity in Gigabits per Second (Gbps): 56 Gbps
+- Port grouping/link aggregation:
+. Support for IEEE 802.3ad Link Aggregation Control Protocol (LACP)
+● Up to 8 groups
+● Up to 8 ports per group with 16 candidate ports for each (dynamic) 802.3ad link aggregation
+- VLAN:  
+. Support for up to 4,094 VLANs simultaneously
+. Port-based and 802.1Q tag-based VLANs; MAC-based VLAN; protocol-based VLAN; IP subnet-based VLAN
+. Management VLAN
+. Private VLAN with promiscuous, isolated, and community port
+. Private VLAN Edge (PVE), also known as protected ports, with multiple uplinks
+. Guest VLAN, unauthenticated VLAN
+. Dynamic VLAN assignment via RADIUS server along with 802.1x client authentication
+. CPE VLAN
+- Voice VLAN: Voice traffic is automatically assigned to a voice-specific VLAN and treated with appropriate levels of QoS. Voice Services Discovery Protocol (VSDP) delivers network wide zero-touch deployment of voice endpoints and call control devices
+- Multicast TV VLAN 
+- VLAN Translation 
+- Q-in-Q VLANs 
+
+LAYER 3:
+- IPv4 routing: 
+. Wirespeed routing of IPv4 packets
+. Up to 990 static routes and up to 128 IP interfaces
+- IPv6 routing: Wirespeed routing of IPv6 packets
+- Layer 3 Interface: Configuration of Layer 3 interface on physical port, Link Aggregation (LAG), VLAN interface, or loopback interface 
+- Classless Interdomain Routing (CIDR): Support for classless interdomain routing
+- RIP v2: Support for Routing Information Protocol version 2 for dynamic routing
+- Policy-Based Routing (PBR): Flexible routing control to direct packets to different next hop based on IPv4 or IPv6 Access Control List (ACL)
+- DHCP Server:  Switch functions as an IPv4 DHCP server serving IP addresses for multiple DHCP pools/scopes . Support for DHCP options
+- DHCP relay at Layer 3: Relay of DHCP traffic across IP domains
+- User Datagram Protocol(UDP) relay: Relay of broadcast information across Layer 3 domains for application discovery or relaying of Bootstrap Protocol (BOOTP)/DHCP packets
+- Unit Dimensions: 445 x 240 x 44 mm
+- Unit Weight: 2.63 kg
+- Package Contents
+● Cisco Business 350 Series Managed Switch
+● Power Cord (Power adapter for select 8-port and 16-port SKUs)
+● Mounting Kit
+● Quick Start Guide
+"
+24	"24x 10/100/1000 Ethernet ports
+4x 1G SFP uplinks
+
+Layer 2
+- CPU : ARM v7 800 MHz
+- DRAM: 512 MB
+- Flash memory: 256 MB
+- Forwarding bandwidth:  28 Gbps
+- Switching bandwidth : 56 Gbps
+- Forwarding rate (64-byte L3 packets): 41.67Mpps
+- MAC addresses: 16k
+- IPv4 unicast direct routes: 542
+- IPv4 unicast indirect routes: 256
+- IPv6 unicast direct routes: 414
+- IPv6 unicast indirect routes: 128
+- IPv4 multicast routes and IGMP groups: 1024
+- IPv6 multicast groups: 1024
+- IPv6 security ACEs : 600
+- Maximum active VLANs: 256
+- VLAN IDs available: 4094
+- Maximum STP instances: 64
+- Weight 2.63 kg
+- Fanless available
+
+
+"
+25	"Router Cân bằng tải Mikrotik RB1100AHx4
+13 cổng mạng Gigabit (WAN/LAN) tốc độ 10/100/1000, 500 User 
+Chuẩn rack 1U, 1 khe cắm thẻ nhớ MicroSD, 1 cổng RS232
+CPU 4 core 1.4Ghz
+Ram 1GB
+Bộ nhớ NAND 128MB
+2 cổng nguồn 220V hoặc PoE in 20-57V, hoặc 2 cổng nối nguồn -48 (12-57V)
+Công suất sử dụng tối đa 20Wat
+Kèm 1 nguồn cắm adapter 24V-2.5Ah
+Kích thước: 113x89x28mm"
+26	"Router cân bằng tải Mikrotik RB4011iGS+RM
+- 1 cổng SFP
+- 10 cổng mạng Gigabit (WAN/LAN)
+- Cổng PoE trên Port 10
+- Dùng cho 300 người dùng đồng thời.
+- Cấu hình: 4 CPU 1.4G, Ram 1G, NAND 512MB
+- 2 cổng nguồn: 1 công DC từ 12-57VDC hoặc PoE in 18-57V
+- Kích thước: 228 x 120 x 30 mm"
+27	"Router cân bằng tải MikroTik RB750GR3 
+5 cổng Ethernet 10/100/1000 Mbps (tự động nhận diện)
+CPU : Dual Core 880MHz
+RAM : 256MB - Flash : 16MB
+1 cổng USB
+1 khe gắn microSD
+Điện tiêu thụ : 5W
+Chịu tải : 70-90 users"
+28	"Bộ định tuyến Router cân bằng tải MikroTik RB2011UiAS-IN
+ 5 cổng Ethernet 10/100 
+ 5 cổng Ethernet 10/100/1000
+ 1 cổng SFP
+ CPU nominal frequency: 600 MHz.
+ RAM: 128 MB.
+ Kích thước 214mm x 86mm for PCB."
+29	"Bộ định tuyến Mikrotik RB2011UiAS-RM
+10/100 cổng Ethernet
+Cổng Ethernet 10/100/1000 5
+Số cổng USB 1
+Hệ điều hành RouterOS
+Kích thước của bộ nhớ RAM 128 MB
+Dung lượng lưu trữ 128 MB
+Loại lưu trữ NAND
+Điện áp đầu vào được hỗ trợ 8 V – 30 V
+Đã kiểm tra nhiệt độ môi trường xung quanh -35C đến + 65C
+Loại khe cắm USB loại microUSB loại AB
+Bộ điều khiển điện áp Có
+Kích thước 214mm x 86mm cho PCB
+
+"
+30	"Bộ định tuyến Mikrotik RB3011UiAS-RM
+10 cổng RJ45 Gigabit Ethernet 10/100/1000 Mbps
+1 cổng USB 3.0 cho phép thêm thiết bị lưu trữ và một modem 3G/4G bên ngoài
+CPU lõi kép 1.4 Ghz (dual core)
+Bộ nhớ Ram : 1GB
+Hệ điều hành RouterOS
+Khung rackmount 1U
+Màn hình cảm ứng LCD
+1 cổng console"
+31	"Module quang SFP SM 1.25G Wintop YTPS-G35-20LD
+Khoảng cách truyền cáp quang 20 km LC
+Cổng kết nối quang LC
+Bước sóng quang TX: 1310, RX: 1550
+Loại tín hiệu Single-Mode
+Tốc độ truyền dữ liệu 1.25Gbps Single fiber SFP
+Nhiệt độ hoạt động 0 – 70°C
+Nguồn điện 3.3V
+Giao diện kết nối quang Single Fiber LC
+Hỗ trợ Hot Pluggable
+"
+32	"Module quang SFP SM 1.25G Wintop YTPS-G53-20LD
+Khoảng cách truyền cáp quang 20 km LC
+Cổng kết nối quang LC
+Bước sóng quang TX: 1550, RX: 1310
+Loại tín hiệu Single-Mode
+Tốc độ truyền dữ liệu 1.25Gbps Single fiber SFP
+Nhiệt độ hoạt động 0 – 70°C
+Nguồn điện 3.3V
+Giao diện kết nối quang Single Fiber LC
+Hỗ trợ Hot Pluggable
+"
+33	"Module quang SFP 1.25G  Single Mode YTPD-G39-20LD
+Khoảng cách truyền cáp quang 20 km LC
+Cổng kết nối quang LC
+Bước sóng quang TX: 1310, RX: 1310
+Loại tín hiệu Single-Mode
+Tốc độ truyền dữ liệu 1.25Gbps Single fiber SFP
+Nhiệt độ hoạt động 0 – 70°C
+Nguồn điện 3.3V
+Giao diện kết nối quang Single Fiber LC
+Hỗ trợ Hot Pluggable
+"
+34	"Module quang 100Mb Single Mode YTPS-E35-20LD
+Khoảng cách truyền cáp quang 20 km LC
+Cổng kết nối quang LC
+Bước sóng quang TX: 1310, RX: 1550
+Loại tín hiệu Single-Mode
+Tốc độ truyền dữ liệu 100Mbps Single fiber SFP
+Nhiệt độ hoạt động 0 – 70°C
+Nguồn điện 3.3V
+Giao diện kết nối quang Single Fiber LC
+Hỗ trợ Hot Pluggable
+"
+35	"Module quang SFP 100Mb Single Mode YTPS-E53-20LD
+Khoảng cách truyền cáp quang 20 km LC
+Cổng kết nối quang LC
+Bước sóng quang TX: 1550, RX: 1310
+Loại tín hiệu Single-Mode
+Tốc độ truyền dữ liệu  100Mbps Single fiber SFP
+Nhiệt độ hoạt động 0 – 70°C
+Nguồn điện 3.3V
+Giao diện kết nối quang Single Fiber LC
+Hỗ trợ Hot Pluggable
+"
+36	"Module quang SFP 100Mb Single Mode YTPD-E39-20LD
+Khoảng cách truyền cáp quang 20 km LC
+Cổng kết nối quang LC
+Bước sóng quang TX: 1310, RX: 1310
+Loại tín hiệu Single-Mode
+Tốc độ truyền dữ liệu  100Mbps Single fiber SFP
+Nhiệt độ hoạt động 0 – 70°C
+Nguồn điện 3.3V
+Giao diện kết nối quang Single Fiber LC
+Hỗ trợ Hot Pluggable
+"
+37	Dây nhảy quang SC-SC đơn, SM, 3M
+38	Dây nhảy quang SC-SC đôi, SM, 3M
+39	Dây nhảy quang SC-LC đơn, SM, 3M
+40	Dây nhảy quang SC-LC đôi, SM, 3M
+41	Dây nhảy quang LC-LC đơn, SM, 3M
+42	Dây nhảy quang LC-LC đôi, SM, 3M
+43	Dây nhảy quang SC-SC đôi, OM2, 3M
+44	Dây nhảy quang SC-LC đôi, OM2, 3M
+45	Dây nhảy quang LC-LC đôi, OM2, 3M
+46	Dây nhảy quang SC-SC đôi, OM3, 3M
+47	Dây nhảy quang SC-LC đôi, OM3, 3M
+48	Dây nhảy quang LC-LC đôi, OM3, 3M
+49	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter  BT-950GS-20
+
+- Tốc độ truyền dữ liệu: 1Gbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+50	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter  BT-950GS-20A
+
+- Tốc độ truyền dữ liệu: 1Gbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1550nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+51	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter  BT-950GS-20B
+
+- Tốc độ truyền dữ liệu: 1Gbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1550nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+52	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter BT-950SM-25
+
+- Tốc độ truyền dữ liệu: 100Mbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 25km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+53	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter BT-950SM-25A
+
+- Tốc độ truyền dữ liệu: 100Mbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1550nm.
+- Khoản cách truyền dữ liệu: 25km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+54	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter BT-950SM-25B
+
+- Tốc độ truyền dữ liệu: 100Mbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1550nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 25km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+55	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter YT-8110SA-11-20
+
+- Tốc độ truyền dữ liệu: 100Mbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+56	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter  YT-8110SB-11-20A
+
+- Tốc độ truyền dữ liệu: 100Mbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1550nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+57	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter  YT-8110SB-11-20B
+
+- Tốc độ truyền dữ liệu: 100Mbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1550nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+58	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter YT-8110GSA-11-20-AS
+
+- Tốc độ truyền dữ liệu: 1Gbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+59	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter  YT-8110GSB-11-20A-AS
+
+- Tốc độ truyền dữ liệu: 1Gbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1310nm.
+- Bước sóng thu Rx: 1550nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+60	"Bộ chuyển đổi quang điện(Fiber Optic Media Converter) là sản phẩm được chuyển từ tín hiệu dạng điện sang tín hiệu dạng quang và ngược lại.
+Bộ chuyển đổi qung điện chuyển đổi tín hiệu chạy trên mạng cáp đồng sang tín hiệu chạy trên mạng cáp quang mà không cần thay đổi toàn bộ hệ thống mạng. Dựa trên chức năng này, người điều hành mạng có thể nâng cấp hệ thống từ cáp đồng(cáp xoắn cặp UTP, FTP) lên cáp quang mà chỉ tốn rất ít ngân sách, nhân lực và thời gian.
+
+Chuyển đổi quang điện Media Converter YT-8110GSB-11-20B-AS
+
+- Tốc độ truyền dữ liệu: 1Gbps.
+- Loại tín hiệu: Single-Mode.
+- Bước sóng phát Tx: 1550nm.
+- Bước sóng thu Rx: 1310nm.
+- Khoản cách truyền dữ liệu: 20km.
+- Nhiệt độ hoạt động: 0ºC ~ 70ºC.
+- Độ ẩm tương đối: 5% ~ 95%."
+61	"L300 - Router 4G/LTE bán công nghiệp, WiFi chuẩn N 300Mbps - chuyên dụng cho xe khách, hệ thống camera 
+- Router 4G/LTE 1 SIM slot  tương thích với tất cả các nhà mạng, không cần cấu hình
+- 1 cổng Fast Ethernet WAN
+- 4 cổng Fast Ethernet LAN
+- 2 antena băng tần 2.4GHz chuẩn 802.11n với tốc độ 300Mbps.
+- 2 antena LTE có thể tháo rời, độ nhạy cao.
+- Hỗ trợ tính năng tự đông thiết lập lại kết nối 3G/4G sau khi bị mất kết nối 3G/4G 
+- Chức năng giới hạn số lượng kết nối.
+- Lập lịch tắt / mở WIFI, Lập lịch tự động Reboot.
+- Vỏ sắt giúp thiết bị chịu được nhiệt độ cao , môi trường khắc nghiệt"
+62	"AP-POE48-GE - Adaper 48V Gigabit Ethernet Port  
+Thiết bị cung cấp nguồn DC lên đến 48V đủ cho tất cả thiết bị sử dụng nguồn PoE hiện nay Camera IP, Access Point, VoIP...
+Input: 100-240VAC, 0.75A MAX 50/60Hz.
+Output 48VDC, 0.5A.
+Passive PoE Injector
+Tương thích với các thiết bị sử dụng nguồn PoE 802.3af/at, tuyệt đối không nối vào thiết bị không hổ trợ PoE. 
+1 port LAN 10/100/1000Mbps dành cho truyền dữ liệu.
+1 port PoE dùng truyền/nhận tín hiệu và cấp nguồn 48VDC cho thiết bị cấp nguồn PoE như Camera IP, Access Point, VoIP..."
+63	"APTEK SF1042P - Switch 4 port PoE unmanaged
+- 4 port PoE 10/100Mbps chuẩn IEEE 802.af/at 
+- 2 port uplink 10/100 Mbps: 1 port kết nối modem hoặc switch trung tâm, 1 port kết nối với đầu ghi.
+- Công suất tối đa của mỗi port PoE 30W, tổng công suất tối đa 60W
+- Hỗ trợ extended mode (CCTV mode): các port PoE sẽ bị cô lập với nhau, chỉ kết nối với port uplink, truyền tín hiệu và nguồn PoE với khoảng cách 250m. Tốc độ truyển dữ liệu tối đa của các port PoE khi chọn mode extended là 10 Mbps.
+- MAC address table: 1K
+- Khả năng chống sét 4kV
+- Nguồn: AC 100 ~ 240V
+- Dễ dàng sử dụng, không cần cấu hình"
+64	"APTEK SF1052P - Switch 4 port PoE unmanaged
+- 5 port PoE 10/100Mbps chuẩn IEEE 802.af/at 
+- 2 port uplink 10/100 Mbps: 1 port kết nối modem hoặc switch trung tâm, 1 port kết nối với đầu ghi.
+- Công suất tối đa của mỗi port PoE 30W, tổng công suất tối đa 78W
+- Hỗ trợ extended mode (CCTV mode): các port PoE sẽ bị cô lập với nhau, chỉ kết nối với port uplink, truyền tín hiệu và nguồn PoE với khoảng cách 250m. Tốc độ truyển dữ liệu tối đa của các port PoE khi chọn mode extended là 10 Mbps.
+- Hỗ trợ tính năng Watch-dog tự động phát hiện camera bị treo và khởi động lại.
+- Hỗ trợ QoS Port Priority: ưu tiên cấp nguồn cho port 1 và port 2
+- MAC address table: 1K
+- Khả năng chống sét 4kV
+- Nguồn: AC 100 ~ 240V"
+65	"SF1082FP - Switch 8 port PoE & 2 Uplink FE - chuyên dụng cho camera
+- 8 port PoE 10/100Mbps chuẩn IEEE 802.af/at 
+- 2 port uplink 10/100Mpbs: 1 port kết nối với modem hoặc switch trung tâm, 1 port kết nối với đầu ghi.
+- Công suất tối đa của mỗi port PoE 30W, tổng công suất tối đa 120W.
+- Tích hợp extended mode (CCTV mode): các port PoE sẽ bị cô lập với nhau, chỉ kết nối với port uplink, truyền tín hiệu và nguồn với khoảng cách 250m. Tốc độ truyển dữ liệu tối đa của các port PoE khi chọn mode extended là 10 Mbps.
+- MAC address table: 2K
+- Khả năng chống sét 4kV
+- Nguồn: AC 100 ~ 240V"
+66	"SF1082P - Switch 8 port PoE & 2 Uplink Gigabit - chuyên dụng cho camera
+- 8 port PoE 10/100Mbps chuẩn IEEE 802.af/at 
+- 2 port uplink Gigabit LAN: 1 port kết nối với modem hoặc switch trung tâm, 1 port kết nối với đầu ghi.
+- Công suất tối đa của mỗi port PoE 30W, tổng công suất tối đa 120W.
+- Tích hợp extended mode (CCTV mode): các port PoE sẽ bị cô lập với nhau, chỉ kết nối với port uplink, truyền tín hiệu và nguồn với khoảng cách 250m. Tốc độ truyển dữ liệu tối đa của các port PoE khi chọn mode extended là 10 Mbps.
+- MAC address table: 2K
+- Khả năng chống sét 4kV
+- Nguồn: AC 100 ~ 240V"
+67	"APTEK SF1163P - Switch 16 port PoE unmanaged
+- 16 port PoE 10/100Mbps chuẩn IEEE 802.af/at 
+- 1 port uplink Gigabit LAN và 1 port combo Gigabit LAN + SFP slot Gigabit: 1 port kết nối với modem hoặc switch trung tâm, 1 port kết nối với đầu ghi.
+- Công suất tối đa của mỗi port PoE là 30W, tổng công suất tối đa là 250W.
+- Tích hợp extended mode (CCTV mode): các port PoE sẽ bị cô lập với nhau, chỉ kết nối với port uplink, hỗ trợ truyền tín hiệu và nguồn với khoảng cách 250m. Tốc độ truyển dữ liệu tối đa của các port PoE khi chọn mode extended là 10 Mbps.
+- MAC address table: 2K
+- Khả năng chống sét 4kV
+- Nguồn: AC 100 ~ 240V"
+68	"SG2082P - Switch 8 Port PoE L2 Managed Gigabit Switch with 2 slot SFP
+- 8 port LAN Gigabit PoE chuẩn IEEE 802.3af/at
+- 02 port SFP slot Gigabit
+- Hỗ trợ chia VLAN 802.1q, Port based VLAN, MAC based VLAN
+- Theo dõi mức tiêu thụ của từng port (W)
+- Lập lịch cung cấp nguồn cho từng port (tiết kiệm điện năng)
+- Tính năng LACP giúp gộp băng thông đường truyền
+- Tính năng Spanning Tree, Loop detection giúp tăng cường độ ổn định hệ thống
+- DHCP snooping chống giả mạo DHCP server
+- ACL, Port security, ARP Inspection, DoS Defend
+- Tổng công suất nguồn cấp PoE: 120W
+- Cấu hình bằng giao diện web và dòng lệnh"
+69	"SG2164P - Switch 16 Port PoE L2 Managed Gigabit Switch with 2 Gigabit Lan & 2 slot SFP uplink
+- 16 port LAN Gigabit PoE chuẩn IEEE 802.3af/at
+- 02 port  Gigabit RJ45 + 02 port SFP slot Gigabit
+- Hỗ trợ chia VLAN 802.1q, Port based VLAN, MAC based VLAN
+- Theo dõi mức tiêu thụ của từng port (W)
+- Lập lịch cung cấp nguồn cho từng port (tiết kiệm điện năng)
+- Tính năng LACP giúp gộp băng thông đường truyền
+- Tính năng Spanning Tree, Loop detection giúp tăng cường độ ổn định hệ thống
+- DHCP snooping chống giả mạo DHCP server
+- ACL, Port security, ARP Inspection, DoS Defend
+- Tổng công suất nguồn cấp PoE: 300W
+- Cấu hình bằng giao diện web và dòng lệnh"
+70	"Đầu mạng RJ45 DINTEK UTP Cat.5e, chuyên dụng cho ngành mạng với khả năng truyền tải internet tốc độ cao.
+
+Số lượng 100 đầu/bịch.
+Được thiết kế chuyên dụng cho cáp Cat.5e, cho phép truyền tải internet với tốc độ Gigabit.
+Được làm bằng loại nhựa độ bền cao, chịu được môi trường khắc nghiệt.
+Chân tiếp xúc được làm bằng hợp kim đồng mạ vàng, giúp chống oxy hóa, đảm bảo tiếp xúc tốt và truyền tín hiệu tốt nhất.
+Ứng dụng rộng rãi trong ngành mạng, phù hợp với các tiêu chuẩn IEEE 802.3, IEEE 802.3u...
+Thân thiện với môi trường."
+71	"Đầu mạng RJ45 DINTEK UTP Cat.6, chuyên dụng cho Cat6 truyền tải internet tốc độ cao.
+
+Số lượng 100 đầu/bịch.
+Được thiết kế chuyên dụng cho cáp Cat.6/6A, cho phép truyền tải internet với tốc độ Gigabit.
+Được làm bằng loại nhựa cao cấp độ bền cao, chịu được môi trường khắc nghiệt.
+Chân tiếp xúc được làm bằng hợp kim đồng mạ vàng, giúp chống oxy hóa, đảm bảo tiếp xúc tốt và truyền tín hiệu tốt nhất.
+Ứng dụng rộng rãi trong ngành mạng, phù hợp với các tiêu chuẩn IEEE 802.3, IEEE 802.3u...
+Thân thiện với môi trường."
+72	"Crimping tool – kềm bấm mạng, for 6/8P modular used
+
+Dụng cụ “một cho tất cả” cho phép bạn cắt cáp, tách vỏ cáp, bấm đầu mạng…
+Dụng cụ bao gồm 2 đầu modul 8p và 6p. Hỗ trợ đa dạng đầu bấm như RJ45, RJ12…
+Thao tác dễ dàng.
+Khung théo carbon, được xử lý nhiệt với lớp phủ oxi hóa màu đen mang lại độ bền cao.
+Bộ phận vảo vệ lưỡi dao tăng độ bền và sự an toàn.
+Tay cầm thoải mái giúp giảm mỏi trong quá trình thao tác."
+73	"Punch down tool – dụng cụ nhấn cáp 
+
+Thích hợp cho hệ thống kết nối chéo 110, nhấn và cắt trong một thao tác.
+Cho phép thay đổi lực nhấn cho từng mục đích khác nhau.
+Thiết kế dễ dàng cầm nắm và sử dụng. Kích thước nhỏ tiện dụng cho việc mang theo hoặc để trong các túi dụng cụ.
+Thiết kế với lò xo cho phép thao tác nhấn và trở lại đơn giản hơn.
+2 đầu lưỡi dao bằng thép hợp kim, có thể thay đổi linh hoạt, đầu vừa nhấn vừa cắt một đầu chỉ nhấn ko cắt."
+74	"DINTEK Patch Panel Cat.5e UTP 1U 24P 19inch
+
+Đáp ứng các yêu cầu về hiệu suất phần cứng khi kết nối với Cat.5e theo tiêu chuẩn TIA/EIA-568-B.2.
+Chuyên dùng cho Cat.5e UTP.
+Patch panel bao gồm 24 port, với kích thước 19inch phù hợp với các tủ rack, ODF hiện nay.
+Cho phép đánh số các ổ cắm để dễ dàng quản lý."
+75	"DINTEK Patch Panel Cat.6 UTP 1U 24P 19inch
+
+Đáp ứng các yêu cầu về hiệu suất phần cứng khi kết nối với Cat.6 theo tiêu chuẩn TIA/EIA-568-B.2.
+Chuyên dùng cho Cat.6 UTP.
+Patch panel bao gồm 24 port, với kích thước 19inch phù hợp với các tủ rack, ODF hiện nay.
+Cho phép đánh số và màu các ổ cắm để dễ dàng quản lý."
+76	"Hộp phối quang dùng trong nhà ODF 4FO FTTH có đầy đủ phụ kiện, đã bao gồm dây nối SC/UPC
+Hộp phối quang treo tường là thiết bị dùng chủ yếu cho các kết nối quang treo tường.
+Chúng quản lý và bảo vệ các điểm đấu nối quang như mối hàn quang, dây hàn nối quang, đầu nối quang (adapter), dây nhảy quang, một số thiết bị đi kèm như bộ chia quang, bộ chuyển đổi quang điện. 
+Hộp phối quang có thể được dùng để treo trên tường, treo trên cột trong nhà
+Với thiết kế nhỏ gọn thẩm mỹ.
+Treo trường trong nhà.
+Chất liệu: ABS&PC.
+Có thể dùng adapter FC, SC, ST hoặc LC.
+Hộp phối quang làm bằng nhựa.
+Bao gồm: Ống co nhiệt, adapter SC hoặc FC.FC
+"
+77	"Hộp phối quang dùng trong nhà ODF 8FO FTTH có đầy đủ phụ kiện, đã bao gồm dây nối SC/UPC
+Hộp phối quang treo tường là thiết bị dùng chủ yếu cho các kết nối quang treo tường.
+Chúng quản lý và bảo vệ các điểm đấu nối quang như mối hàn quang, dây hàn nối quang, đầu nối quang (adapter), dây nhảy quang, một số thiết bị đi kèm như bộ chia quang, bộ chuyển đổi quang điện. 
+Hộp phối quang có thể được dùng để treo trên tường, treo trên cột trong nhà
+Với thiết kế nhỏ gọn thẩm mỹ.
+Treo trường trong nhà.
+Chất liệu: ABS&PC.
+Có thể dùng adapter FC, SC, ST hoặc LC.
+Hộp phối quang làm bằng nhựa.
+Bao gồm: Ống co nhiệt, adapter SC hoặc FC.FC
+"
+78	"Hộp phối quang dùng trong nhà khay trượt ODF 24FO FTTH có đầy đủ phụ kiện, đã bao gồm dây nối SC/UPC
+Hộp phối quang treo tường là thiết bị dùng chủ yếu cho các kết nối quang treo tường.
+Chúng quản lý và bảo vệ các điểm đấu nối quang như mối hàn quang, dây hàn nối quang, đầu nối quang (adapter), dây nhảy quang, một số thiết bị đi kèm như bộ chia quang, bộ chuyển đổi quang điện. 
+Hộp phối quang có thể được dùng để treo trên tường, treo trên cột trong nhà
+Với thiết kế nhỏ gọn thẩm mỹ.
+Treo trường trong nhà.
+Chất liệu: kim loại
+Có thể dùng adapter FC, SC, ST hoặc LC.
+Hộp phối quang làm bằng nhựa.
+Bao gồm: Ống co nhiệt, adapter SC hoặc FC.FC
+"
+79	"Bộ phát UniFi UAP AC Pro
+Chuyên dụng: Trong nhà với 2 dải tần sử dụng đồng thời 2.4Ghz và 5Ghz
+• Chuẩn: 802.11 a/b/g/n/ac (450 Mbps/ 2,4GHz và 1300Mbps/ 5GHz)
+• Tần số: 2.4 Ghz và 5Ghz
+• Cổng kết nối: 10/100/1000 x 2 cổng.
+• Cổng USB: 1 cổng.
+• Chế độ: AP, WDS.
+• Công suất phát : Mạnh, tần số 2.4 GHz: 22 dBm, 5GHz: 22 dBm
+• Anten tích hợp sẵn: MIMO 3×3 (2,4GHz & 5GHz)
+• Bảo mật: WEP, WPA-PSK, WPA-TKIP, WPA2 AES, 802.11i
+• Hổ trợ: VLAN theo chuẩn 802.11Q, WMM, giới hạn tốc độ truy cập cho từng người dùng.
+• Vùng phủ sóng/ Người dùng đồng thời: 2500m2 không che chắn/ 100 người
+• Phụ kiện: Nguồn PoE 48V hổ trợ chuẩn 802.3 af/at"
+80	"Bộ phát UniFi  U6 Lite - WiFi 6 chuẩn AX, tốc độ 1501Mbps
+2×2 Wi-Fi 6 hiệu quả cao
+Băng tần 5 GHz 2×2 MU-MIMO và OFDMA với tốc độ vô tuyến 1,2 Gbps
+Băng tần 2,4 GHz 2×2 MIMO với tốc độ vô tuyến 300 Mbps
+Gigabit Ethernet, được cấp nguồn với 802.3af PoE
+Tương thích với các nắp UAP-nanoHD và khung gắn chìm
+Được quản lý bởi UniFi Network Controller phiên bản: 5.14.3 trở lên
+Sản phẩm chưa bao gồm nguồn "
+81	"Bộ phát Ubiquiti UniFi U6 LR - WiFi 6 chuẩn AX, tốc độ 3.0 Gbps
+Bộ xử lý lõi kép 1,3 GHz (hiện đã được nâng cấp để hỗ trợ hiệu suất TCP / IP full-duplex 1 Gbps)
+Băng tần 5 GHz 4×4 MU-MIMO và OFDMA với tốc độ vô tuyến 2,4 Gbps
+Băng tần 2,4 GHz 4×4 MIMO với tốc độ vô tuyến 600 Mbps
+Được hỗ trợ với 802.3at PoE
+Bộ phát wifi UniFi 6 Long-Range (U6-LR) được quản lý bởi UniFi Network Controller"
+82	" Cáp mạng Cat5eUTP  COMMSCOPE P/N: 6-219590-2
+ Cáp mạng Category 5e UTP, CM, 4-Pair, 200 Mhz, White (màu trắng), 305 mét/thùng.
+Cáp Category 5e COMMSCOPE vượt tất cả các yêu cầu về hiệu suất chuẩn 5e của TIA/EIA 568-B.2 và ISO/IEC 11801 Class D. Chúng thỏa mãn tất cả các yêu cầu hiệu suất cho những ứng dụng hiện tại và tương lai chẳng hạn như : Gigabit Ethernet, 100BASE-TX, Token Ring, 155 Mbps ATM, 100 Mbps TP-PMD, ISDN, video dạng digital hay analog, digital voice (VoIP)…Cáp được sản xuất nhiều màu: Trắng, xám, xanh dương và vàng, được đóng gói vào thùng dạng pull box hay reel-in-box, cũng có thể được đóng vào những cuộn gỗ.
+Hỗ trợ chuẩn Gigabit Ethernet.
+Thỏa tất cả các yêu cầu của Gigabit Ethernet(IEEE 802.3ab).
+Băng thông hỗ trợ tới 200 MHz.
+Độ dày lõi 24 AWG, solid.
+Điện dung: 5.6 nF/100m.
+Trở kháng: 100 ohms +/-15%, 1 MHz to 200 MHz.
+Điện trở dây dẫn: 9.38 ohms max/100m.
+Điện áp: 300VAC hoặc VDC.
+Độ trễ truyền: 538 ns/100 m max. @ 100 MHz.
+Độ uốn cong: 4 lần đường kính cáp.
+Dây dẫn bằng đồng dạng cứng - solid, đường kính lõi 24 AWG.
+Vỏ bọc cách điện: Polyethylene, 0.008in.
+Vỏ bọc: 0.015in, PVC.
+Nhiệt độ hoạt động: -20°C – 60°C."
+83	"Cáp mạng chống nhiễu Cat5FTP  COMMSCOPE P/N: 219413-2
+Dây dẫn:  Đồng nguyên chất dạng cứng - Solid
+Đường kính lõi 24 AWG.
+Điện dung: 5.6 nF/100m.
+Trở kháng: 100 ohms +/-15%, 1 MHz to 200 MHz.
+Điện trở dây dẫn: 9.38 ohms max/100m.
+Điện áp : 300VAC hoặc VDC.
+Độ trễ truyền: 536 ns/100 m max. @ 100 MHz.
+Độ uốn cong: (4 X đường kính cáp) ≈ 1"".
+Vỏ bọc cách điện: Polyethylene, 0.008in.
+Vỏ bọc: 0.015in (Þ.230), PVC.
+Nhiệt độ hoạt động: -20°C – 60°C.
+Nhiệt độ lưu trữ: -20°C – 80°C."
+84	" Cáp mạng Cat6UTP  COMMSCOPE P/N: 1427254-6
+ Cáp xoắn đôi Cat 6 COMMSCOPE thỏa và vượt các yêu cầu hiệu suất chuẩn Category 6 theo TIA/EIA-568-B và ISO/IEC 11801 Class E. Chúng thỏa mãn tất cả các yêu cầu hiệu suất cho những ứng dụng hiện tại và tương lai chẳng hạn như : Gigabit Ethernet (1000BASE-TX), 10/100BASE-TX, token ring, 155 Mbps ATM, 100 Mbps TP-PMD, ISDN, video dạng digital hay analog, digital voice (VoIP)… Vỏ cáp có nhiều màu trắng, xám, xanh và vàng, được đóng gói dạng wooden reel, với chiều dài 1000 feet.
+Hỗ trợ chuẩn Gigabit Ethernet.
+Thỏa tất cả các yêu cầu của Gigabit Ethernet(IEEE 802.3ab).
+Thẩm tra độc lập bởi ETL SEMKO.
+Băng thông hỗ trợ lên tới 600 MHz.
+Hiệu suất 3dB NEXT trên chuẩn Cat 6.
+Dây dẫn bằng đồng dạng cứng - solid, đường kính lõi 23 AWG.
+Vỏ bọc cách điện: Polyethylene, 0.0097in.
+Vỏ bọc: 0.025in, PVC.
+Nhiệt độ hoạt động: -20°C – 60°C."
+85	"Đầu mạng Commscope P/N: 5-554720-3 RJ45 Cat5 
+– Chân mạ vàng chất lượng cao, đạt chuẩn 10/100/1000 MB.
+– Chất lượng nhựa cao cấp, đẹp và bền.
+–  Màu trong suốt có độ đàn hồi cao luôn giữ cho hạt mạng cố định.
+– Chân RJ45 được mạ vàng độ mịn bóng cao, bản to giúp cho độ tiếp xúc tốt nhất, ổn định tín hiệu đường – truyền và giảm độ suy hao tín hiệu tối đa."
+86	"Đầu bấm mạng Cat6 Commscope P/N: 2111989-3
+– Chân mạ vàng chất lượng cao, đạt chuẩn 10/100/1000 MB.
+– Chất lượng nhựa cao cấp, đẹp và bền.
+–  Màu trong suốt có độ đàn hồi cao luôn giữ cho hạt mạng cố định.
+– Chân RJ45 được mạ vàng độ mịn bóng cao, bản to giúp cho độ tiếp xúc tốt nhất, ổn định tín hiệu đường – truyền và giảm độ suy hao tín hiệu tối đa."
+87	"Cáp mạng CCA Cat 5e UTP, sử dụng vỏ bọc nhựa PVC, 24AWG...  
+Thiết kế với 4 cặp dây, chất liệu: CCA, kích thước: 24AWG (0.51mm).
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Cho phép cấp nguồn qua Ethernet (PoE) 
+Cáp APTEK đạt chuẩn FLUKE NETWORKS bằng máy test cáp FLUKE NETWORKS (DTX-1800).
+Quy cách: 305m/thùng, vỏ bảo vệ PVC, màu trắng"
+88	"DVCOM Cáp mạng chống nhiễu Cat.5FTP - Hợp kim nhôm (CCA)
+Dây cáp mạng chuẩn quốc tế Cat.5FTP.
+Thiết kế với 4 cặp dây, chất liệu: đồng nguyên chất, kích thước: 24AWG (0.51mm), bọc nhôm chống nhiễu tăng ổn định cho hệ thống.
+Dây cáp thép gia cường cho phép treo và móc, cho việc triển khai ngoài trời dễ dàng.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Quy cách: 305m/thùng, vỏ bảo vệ PVC màu đen.
+Thích hợp sử dụng cho việc triển khai camera, hệ thống mạng, … ngoài trời"
+89	"DVCOM Cáp mạng  Cat.5e -  Đồng nguyên chất
+Dây cáp mạng chuẩn quốc tế Cat.5e.
+Thiết kế với 4 cặp dây, chất liệu: Lõi đồng nguyên chất, kích thước: 24AWG (0.51mm).
+Chạy được tốc độ thật 1G với khoảng cách 60m.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Cho phép cấp nguồn qua Ethernet (PoE) 
+Quy cách: 350m/thùng, vỏ bảo vệ PVC màu trắng.
+Thích hợp sử dụng cho việc triển khai camera, hệ thống mạng."
+90	"DVCOM Cáp mạng Cat.5e treo ngoài trời - Đồng nguyên chất
+Dây cáp mạng chuẩn quốc tế Cat.5e.
+Thiết kế với 4 cặp dây, chất liệu: đồng nguyên chất, kích thước: 24AWG (0.51mm).
+Dây cáp thép gia cường cho phép treo và móc, cho việc triển khai ngoài trời dễ dàng.
+Chạy được tốc độ thật 1G với khoảng cách 60m.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Quy cách: 305m/thùng, vỏ bảo vệ PVC màu đen.
+Thích hợp sử dụng cho việc triển khai camera, hệ thống mạng, … ngoài trời"
+91	"DVCOM Cáp mạng  Cat.6UTP - Hợp kim nhôm (CCA)
+Cáp mạng CCA CAT.6 UTP, sử dụng vỏ bọc nhựa PVC, 23AWG (0.57mm).
+Thiết kế với 4 cặp dây, chất liệu: CCA, kích thước: 23AWG.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Cho phép cấp nguồn qua Ethernet (PoE) .
+Cáp APTEK đạt chuẩn FLUKE NETWORKS bằng máy test cáp FLUKE NETWORKS (DTX-1800)
+Quy cách: 305m/thùng, vỏ bảo vệ PVC màu xanh ."
+92	"DVCOM Cáp mạng Cat.6UTP treo ngoài trời - Hợp kim nhôm (CCA)
+Dây cáp mạng chuẩn quốc tế Cat.6.
+Thiết kế với 4 cặp dây, chất liệu: Lõi đồng nguyên chất, kích thước: 23AWG (0.57mm).
+Dây cáp thép gia cường cho phép treo và móc, cho việc triển khai ngoài trời dễ dàng.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Quy cách: 305m/thùng, vỏ bảo vệ PVC màu đen.
+Thích hợp sử dụng cho việc triển khai camera ngoài trời, hệ thống mạng, …"
+93	"DVCOM Cáp mạng  Cat.6UTP -  Đồng nguyên chất
+Dây cáp mạng chuẩn quốc tế Cat.6.
+Thiết kế với 4 cặp dây, chất liệu: Lõi đồng nguyên chất, kích thước: 23AWG (0.57mm).
+Chạy được tốc độ thật 1G với khoảng cách 100m.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Cho phép cấp nguồn qua Ethernet (PoE).
+Quy cách: 305m/thùng, vỏ bảo vệ PVC màu xanh.
+Thích hợp sử dụng cho việc triển khai camera HD, hệ thống mạng tốc độ cao, …"
+94	"DVCOM Cáp mạng Cat.6UTP treo ngoài trời - Đồng nguyên chất
+Dây cáp mạng chuẩn quốc tế Cat.6.
+Thiết kế với 4 cặp dây, chất liệu: Lõi đồng nguyên chất, kích thước: 23AWG (0.57mm).
+Dây cáp thép gia cường cho phép treo và móc, cho việc triển khai ngoài trời dễ dàng.
+Chạy được tốc độ thật 1G với khoảng cách 100m.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Quy cách: 305m/thùng, vỏ bảo vệ PVC màu đen.
+Thích hợp sử dụng cho việc triển khai camera ngoài trời, hệ thống mạng, …"
+95	Cáp đồng trục RG6 UNISAT 1 lớp bạc, cuộn 100m - Màu Trắng
+96	Cáp đồng trục kèm nguồn RG6 + 2C UNISAT, cuộn 100m - Màu trắng
+97	"Cáp đồng trục RG6 UNISAT 1 lớp bạc, cuộn 305m
+Màu: Trắng , Đen"
+98	"Cáp đồng trục RG6 UNISAT 2 lớp bạc chống nhiễu, cuộn 305m
+Màu: Trắng"
+99	"Cáp đồng trục kèm nguồn RG6 + 2C UNISAT, cuộn 305m
+Màu: Trắng, Đen"
+100	"Vigor2927Fac High Througput Enterprise Dual Wan Load Balancing VPN Fiber Router - Router quang VPN Wan kép chuyên nghiệp cho Doanh Nghiệp/ Nhà Hàng / Khách Sạn chịu tải 150 user- Hỗ trợ WiFi Marketing
+- WAN 1 cổng quang gắn SFP 1.25Gbps, 1 hoặc 2 sợi quang
+- WAN 2 có thể chuyển đổi WAN/LAN Gigabit Ethernet, RJ45.
+- 5 cổng Lan Gigabit, hỗ trợ VLAN tag 802.1q chia 16 VLAN (8 Subnet)
+- 2 cổng USB kết nối USB 3G/4G, Printer,...
+- NAT Session: 60.000 / NAT Throughput: 1.8 Gbps (Dual Wan), chịu tải 150 user
+- Cân bằng tải (cộng gộp băng thông) hoặc dự phòng các đường truyền internet (Loadbalance/ Failover
+- Hỗ trợ triển khai dịch vụ cao cấp: Static IP, PPOE, PPTP/L2TP, DHCP…
+- Hỗ trợ các dịch vụ: Leasedline, L2VPN, L3VPN, MetroNET... trên sub interface (NAT hoặc Routing)
+- Hỗ trợ đường truyền đa dịch vụ (IPTV, Internet, VoIP,...)
+- VPN Server 50 kênh (PPTP, L2TP, IPSec(IKEv1, IKEv2), SSL), Open VPN + SSL VPN: 25
+- IPsec VPN Performnace: 290Mbps / SSL VPN Performance: 120Mbps
+- Kiểm soát và quản lý băng thông giúp tối ưu hóa đường truyền internet
+- Firewall mạnh mẽ, linh hoạt, quản trị phân quyền truy cập Internet (IP/MAC Address, Port Service, URL/Web content filter, schedule...), Firewall SPI dựa trên đối tượng, quản lý nội dung (CSM).
+- Web portal: Hiện trang quảng cáo khi khách hàng kết nối internet
+- Tích hợp Wi-Fi Marketing từ các nhà phát triển hàng đầu như Meganet, VNWIFI, Nextify...
+- DrayDDNS tên miền động miễn phí của DrayTek
+- Quản lý tập trung VPN cho 8 site Router Vigor khác qua Internet (CVM)
+- Quản lý tập trung cho 20 Access Point (APM), 10 Switch (SWM)"
+101	"Router Wi-Fi Băng Tần Kép AC1200
+Hỗ trợ 4 cổng 10/100Mbps LAN, 1 cổng 10/100Mbps WAN.
+Chuẩn không dây: IEEE 802.11n/g/b ở băng tần 2.4GHz, IEEE 802.11ac/n/a ở băng tần 5GHz.
+Kết nối đồng thời tần số 2.4GHz tốc độ 300Mbps và tần số 5GHz tốc độ 867Mbps.
+Hỗ trợ 1 cổng USB 2.0.
+Hỗ trợ 2 ăng ten cố định.
+Nút tắt / mở Wi-Fi cho phép người dùng chuyển vô tuyến không dây giữa tắt và mở.
+Mã hóa WPA-PSK/ WPA2-PSK cung cấp cho mạng người dùng tính phòng thủ chủ động chống lại các mối đe dọa an ninh.
+Chức năng không dây: Enable/ Disable Wireless Radio, WMM, Wireless Statistics.
+Chức năng bảo mật: 64/ 128-bit WEP, WPA / WPA2, WPA-PSK/ WPA2-PSK encryption."
+102	"Access Point Wi-Fi Gắn Trần Gigabit AC1750 MU-MIMO EAP245
+- Tốc độ Wi-Fi 450Mbps trên băng tần 2.4GHz và 1300Mbps trên băng tần 5GHz, cung cấp tổng tốc độ Wi-Fi 1750Mbps
+- Hỗ trợ chuyển vùng liền mạch để các cuộc gọi thoại và video mượt mà, không bị ảnh hưởng khi người dùng di chuyển qua các vị trí
+- Quản lý tập trung trên cloud miễn phí và ứng dụng Omada cho quản lý cực kỳ dễ dàng và tiện lợi.
+- Hỗ trợ cấp nguồn qua Ethernet(802.3af) để cài đặt thuận tiện và tiết kiệm chi phí hơn.
+- Bảo mật mạng khách với nhiều tùy chọn xác thực(SMS/Facebook Wi-Fi/ Voucher,v.v.) và các công nghệ bảo mật không dây phong phú.
+- Band Steering tự động chuyển các thiết bị băng tần kép đến băng tần 5GHz rộng hơn để kết nối nhanh hơn.
+- Cân bằng tải đảm bảo số lượng lớn người dùng trong mạng doanh nghiệp mật độ cao có trải nghiệm mạng mượt mà hơn
+- Hỗ trợ quản lý VLAN để quản lý mạng nâng cao"
+103	"Bộ phát wifi mesh TP-Link Deco E4 (3-Pack)
+Tốc độ WIFI: AC1200
+Chuẩn kết nối: Chuẩn AC
+Angten: 2 Ăng-ten ngầm
+Cổng kết nối: 2 x Cổng 10/100 Mbps/1-Pack
+Tốc độ LAN: 10/100Mbps
+Deco sử dụng một hệ thống các thiết bị để đạt được vùng phủ sóng Wi-Fi liền mạch cho cả căn nhà - loại bỏ các vùng Wi-Fi yếu một lần và mãi mãi!
+Công nghệ Mesh Deco tiên tiến, các thiết bị kết hợp với nhau để tạo thành một mạng thống nhất với một tên mạng duy nhất. Các thiết bị kết nối sẽ tự động chuyển đổi giữa các Deco khi bạn di chuyển trong nhà để có tốc độ nhanh nhất có thể.
+Một bộ gồm hai thiết bị Deco E4 có thể tạo ra vùng phủ Wi-Fi lên đến 260 mét vuông (phiên bản EU). Và nếu như vậy vẫn là chưa đủ, bạn chỉ cần thêm thiết bị Deco vào hệ thống Deco hiện có của bạn để gia tăng vùng phủ.
+Deco E4 cung cấp kết nối nhanh và ổn định với tốc độ lên tới 1167 Mbps với khả năng hoạt động cùng với modem và nhà cung cấp dịch vụ internet của bạn.
+Deco có thể xử lý dữ liệu truy cập từ các mạng có lưu lượng lớn, cung cấp các kết nối không bị lag lên đến 100 thiết bị.
+Quyền kiểm soát của phụ huynh giới hạn thời gian trực tuyến và chặn các trang web không phù hợp theo từng hồ sơ khác nhau được tạo cho mỗi thành viên trong gia đình.
+Thiết lập dễ dàng hơn bao giờ hết với ứng dụng Deco hướng dẫn bạn từng bước."
+104	"Router Wi-Fi Chuẩn N Tốc Độ 300Mbps TL-WR 841N
+Tốc độ LAN 10/100Mbps
+Tốc độ WIFI Wifi 300Mbps
+Angten  2 Ăng-ten
+Cổng giao tiếp 4 cổng LAN 10/100Mbps; 1 cổng WAN 10/100Mbps
+Mô tả khác Tốc độ không dây chuẩn N lên đến 300Mbps, rất thuận lợi để sử dụng cho các ứng dụng nhảy cảm như xem video HD trực tuyến"
+105	"Bộ chia mạng 5 cổng 100Mpbs TPLINK SF1005D
+5 cổng RJ45 10/100Mbps với kỹ thuật chiếm quyền điều khiển cáp (Auto-Negotiation) và hỗ trợ tính năng MDI / MDIX Công nghệ xanh giúp tiết kiệm điện năng lên đến 60% Kiểm soát lưu lượng IEEE 802.3x mang lại khả năng chuyển tải dữ liệu đáng tin cậy Hộp bằng nhựa, thiết kế để bàn"
+106	"Bộ chia mạng 8 cổng Gigabit TL-SG1008D
+8 cổng mạng Gigabit RJ45 tự động đàm phán, Hỗ trợ MDI / MDIX tự động
+Công suất chuyển : 16Gbps
+Công Nghệ Ethernet xanh tiết kiệm điện năng tiêu thụ
+Kiểm soát luồng IEEE 802.3x cung cấp khả năng truyền dữ liệu đáng tin cậy
+Vỏ nhựa, thiết kế để bàn hoặc treo tường
+Cắm và Sử Dụng, không cần cấu hình"
+107	"Bộ chia mạng 16 cổng Gigabit TL-SG1016D
+16 cổng mạng Gigabit RJ45 tự động đàm phán, Hỗ trợ MDI / MDIX tự động
+Công suất chuyển : 16Gbps
+Công Nghệ Ethernet xanh tiết kiệm điện năng tiêu thụ
+Kiểm soát luồng IEEE 802.3x cung cấp khả năng truyền dữ liệu đáng tin cậy
+Vỏ nhựa, thiết kế để bàn hoặc treo tường
+Cắm và Sử Dụng, không cần cấu hình"
+108	"Bộ chia mạng 24 cổng Gigabit TL-SG1024D
+24 cổng mạng Gigabit RJ45 tự động đàm phán, Hỗ trợ MDI / MDIX tự động
+Công suất chuyển : 16Gbps
+Công Nghệ Ethernet xanh tiết kiệm điện năng tiêu thụ
+Kiểm soát luồng IEEE 802.3x cung cấp khả năng truyền dữ liệu đáng tin cậy
+Vỏ nhựa, thiết kế để bàn hoặc treo tường
+Cắm và Sử Dụng, không cần cấu hình"
+109	"DVCOM Cáp mạng chống nhiễu Cat.5eFTP -  Đồng nguyên chất
+Dây cáp mạng chuẩn quốc tế Cat.5eFTP.
+Thiết kế với 4 cặp dây, chất liệu: Lõi đồng nguyên chất, kích thước: 24AWG (0.51mm), bọc nhôm chống nhiễu tăng ổn định cho hệ thống.
+Chạy được tốc độ thật 1G với khoảng cách 60m.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Cho phép cấp nguồn qua Ethernet (PoE) 
+Quy cách: 350m/thùng, vỏ bảo vệ PVC màu trắng.
+Thích hợp sử dụng cho việc triển khai camera, hệ thống mạng."
+110	"DVCOM Cáp mạng  chống nhiễu Cat.6FTP -  Đồng nguyên chất
+Dây cáp mạng chuẩn quốc tế Cat.6FTP.
+Thiết kế với 4 cặp dây, chất liệu: Lõi đồng nguyên chất, kích thước: 23AWG (0.57mm), bọc nhôm chống nhiễu tăng ổn định cho hệ thống.
+Chạy được tốc độ thật 1G với khoảng cách 100m.
+Đáp ứng nhu cầu cho những ứng dụng Gigabit Ethernet, 10/100BASE-TX...
+Cho phép cấp nguồn qua Ethernet (PoE).
+Quy cách: 305m/thùng, vỏ bảo vệ PVC màu xanh.
+Thích hợp sử dụng cho việc triển khai camera HD, hệ thống mạng tốc độ cao, …"
+111	"Bộ chia mạng 8 cổng 100Mb TL-SF1008D
+8 cổng RJ45 tự động tương thích tốc độ 10/100Mbps (Auto-Negotiation) và hỗ trợ chuyển đổi MDI/MDIX.
+Công nghệ Ethernet xanh giúp tiết kiệm điện năng tiêu thụ.
+Kiểm soát lưu lượng IEEE 802.3x mang lại khả năng truyền tải dữ liệu đáng tin cậy.
+Thiết kế để bàn với vỏ nhựa nhỏ gọn.
+Không yêu cầu cấu hình, chỉ cần cắm và và sử dụng"
+112	"Router Wi-Fi MU-MIMO AC1200 Acher C64
+WiFi Wave2 802.11ac– 867 Mbps trên băng tần 5 GHz và 400 Mbps trên băng tần 2.4 GHz†
+Tăng Cường Vùng Phủ WiFi – 4 ăng ten cung cấp kết nối Wi-Fi ổn định và vùng phủ tối ưu
+MU-MIMO – Quản lý mạng dễ dàng trong lòng bàn tay với TetherMU-MIMO TP-Link đạt được hiệu quả gấp 2 lần bằng cách giao tiếp với 2 thiết bị cùng một lúc‡
+Beamforming – Công nghệ Beamforming cung cấp kết nối Wi-Fi hiệu quả cao
+Chế độ Điểm Truy Cập (AP) – Hỗ trợ chế độ Điểm Truy Cập để tạo ra một điểm truy cập WiFi mới
+Kết Nối Thông Minh – Kết nối thông minh hướng máy khách đến băng tần ít tắc nghẽn hơn và Airtime Fairness tối ưu hóa việc sử dụng thời gian
+Dễ Dàng Cài Đặt – Quản lý mạng dễ dàng trong tầm tay bạn với Tether TP-Link"
+113	"Router Wi-Fi  AC750  Acher C24
+Wi-Fi AC tốc độ cao—Wi-Fi băng tần kép AC750 lý tưởng cho việc phát video và tải về tốc độ cao.
+Vùng phủ Wi-Fi rộng lớn—4 ăng ten mang đến vùng phủ Wi-Fi ấn tượng và kết nối ổn định.
+Nhiều chế độ 3-trong-1—Hỗ trợ chế độ Router, Điểm truy cập và Mở rộng sóng, gia tăng độ linh hoạt.
+Quyền kiểm soát của phụ huynh—Quản lý thời gian và cách thức truy cập internet của thiết bị kết nối.
+Mạng khách—Cung cấp truy cập riêng biệt cho khách và đảm bảo bảo mật cho mạng chính.
+Luồng HD mượt mà—Hỗ trợ IGMP Proxy/Snooping, Bridge, andvà Tag VLAN nhằm tối ưu hóa luồng IPTV.
+Hỗ trợ IPv6—Tương thích với Ipv6 (Giao thức Internet phiên bản 6 mới nhất).
+Nhỏ gọn và có thể treo tường—Thiết kế nhỏ gọn, tiết kiệm không gian và phù hợp với nhiều dạng trang trí."
+114	"Router Wi-Fi Gigabit MU-MIMO AC1200  Acher C6
+Wi-Fi Băng Tần Kép AC1200 – 867 Mbps ở băng tần 5 GHz và 300 Mbps ở băng tần 2.4 GHz
+Công Nghệ MU-MIMO – Truyền tải dữ liệu cùng lúc đến nhiều thiết bị với hiệu suất nhanh gấp 2 lần.
+Tăng Cường Vùng Phủ – được trang bị 4 ăng ten ngoài với công nghệ Beamforming mở rộng và tập trung tín hiệu Wi-Fi
+Chế Độ Điểm Truy Cập –Hỗ trợ chế độ Điểm Truy Cập để chuyển kết nối có dây thành mạng Wi-Fi 
+Dễ Dàng Cài Đặt – Cài đặt Wi-Fi của bạn trong vài phút"
+115	"Router Wi-Fi 6  AC1500 Acher AX10
+Công nghệ Wi-Fi 6—Archer AX10 được trang bị công nghệ Wi-Fi mới nhất, Wi-Fi 6, cho tốc độ nhanh hơn, dung lượng cao hơn và giảm thiểu tắc nghẽn mạng.
+Tốc độ 1.5 Gbps thế hệ tiếp theo—Router băng tần kép Archer AX10 đạt tốc độ lên đến 1.5 Gbps (1201 Mbps trên băng tần 5 GHz và 300 Mbps trên băng tần 2.4 GHz).†
+Kết nối nhiều thiết bị—Nhiều kết nối cùng lúc và giảm thiểu độ trễ với OFDMA và MU-MIMO.
+CPU ba nhân—Đáp ứng nhanh cho mọi hoạt động mạng của bạn với CPU ba nhân 1.5GHz.
+Vùng phủ rộng hơn—4 ăng ten và công nghệ Beamforming tập trung tín hiệu đến máy khách cho vùng phủ rộng hơn.† 
+Cổng Gigabit—Cổng Gigabit mang đến cho bạn tốc độ kết nối cực nhanh lên đến 1Gbps.
+Cài đặt dễ dàng—Hoàn tất nâng cấp mạng trong chớp mắt với ứng dụng Tether.
+Tương thích với Alexa—Điểu khiển router của bạn bằng giọng nói,"
+116	"Router Wi-Fi 4G LTE Tốc Độ 300 Mbps
+Mạng 4G tiên tiến – chia sẻ truy cập internet với nhiều thiết bị Wi-Fi tận hưởng tốc độ download lên tới 150Mbps
+Không cần cấu hình – chỉ cần cắm SIM và sử dụng, tương thích với các thẻ SIM của các nhà mạng Mobifone, Vinaphone, Viettel, Vietnamobile
+Hai Ăng-ten LTE tiên tiến có thể tháo rời – tận hưởng kết nối ổn định và hiệu quả với mọi thiết bị nhờ hai ăng ten ngoài
+Chế độ router Wi-Fi – cắm cáp Ethernet vào cổng LAN/WAN để truy cập linh hoạt dưới dạng tùy chọn dự phòng nếu bạn không thể có kết nối 4G"
+117	"Thiết bị phát WiFi Aruba AP 225 hay còn gọi là Aruba Instant IAP-225 hoạt động theo chuẩn A/B/G/N/AC 2.4GHz và 5GHz, cho tốc độ WiFi lên đến 600Mbps đối với sóng 2.4GHz và 1.3Gbps đối với sóng 5GHz.
+- Sản phầm gồm: Thiết bị, chân đế, nguồn, hộp
+Công nghệ ClientMatch™ hỗ trợ lên đến 100  users cho mỗi băng tần. Hỗ trợ 16 SSID. 
+Kỹ thuật 3×3 MIMO and 03 integrated omni-directional downtilt antennas (5dBi cho 2.4 GHz và 6dBi cho 5 GHz) gia tăng vùng phủ sóng và loại bỏ điểm chết. 
+Tính năng Aruba Instant mode cho phép 1 AP phân phối cấu hình tới tất cả các AP khác trong mạng giúp đơn giản hóa việc cài đặt và quản lý mạng không dây. Tính năng đăng nhập bằng cấu hình Captive Portal cho các user truy cập mạng linh hoạt."
+118	"Aruba Instant IAP-325 (RW) 802.11n/ac Dual 4×4:4 MU-MIMO Radio Integrated Antenna AP.
+- Sản phầm gồm: Thiết bị, chân đế, nguồn, hộp
+– Supports up to 1,733 Mbps in the 5 GHz band (with 4SS/VHT80 clients) and 600 Mbps in the 2.4 GHz band (with 4SS/HT40 clients).
+– Eight integrated downtilt omni- directional antennas for 4×4 MIMO with peak antenna gain of 3.5dBi in 2.4GHz and 5.0dBi in 5GHz.
+– Support for up to 256 associated client devices per radio, and up to 16 BSSIDs per radio.
+– Two 10/100/1000BASE-T Ethernet network interfaces (RJ-45).
+– USB 2.0 host interface (Type A connector).
+– Bluetooth Low Energy (BLE) radio.
+– Minimizes interference from 3G/4G cellular networks, distributed antenna systems, and commercial small cell/femtocell equipment.
+– Quality of service for unified communication apps.
+– Power Supply: 12VDC."
+119	17881-6: Face plates - Mặt nạ 1 port, hình vuông có nắp che  85 x 85 x 8.0mm 
+120	17881-6: Face plates - Mặt nạ 2 port, hình vuông có nắp che 85 x 85 x 8.0mm 
+121	17331-6: Face plates - Mặt nạ 1 port, hình chữ nhật có nắp che 70 x 120 x 5.0mm 
+122	17332-6: Face plates - Mặt nạ 2 port,  hình chữ nhật có nắp che 70 x 120 x 5.0mm 
+123	51191-8: Modular Jack - ổ cắm CAT.5e F-type EZI-Keystone Jack, Vertical, mặt nhấn cáp đứng, màu đen
+124	51191-6: Modular Jack - ổ cắm CAT.5e F-type EZI-Keystone Jack, Vertical, mặt nhấn cáp đứng, màu trắng
+125	57055-8: Modular Jack - ổ cắm CAT.6 F-type EZI-Keystone Jack, Vertical, mặt nhấn cáp đứng, màu đen
+126	57055-6: Modular Jack - ổ cắm CAT.6 F-type EZI-Keystone Jack, Vertical, mặt nhấn cáp đứng, màu trắng
+127	5157028-8: Patch panel 24 Port rổng, 19" rack mount, dạng tháo lắp cho từng port
+128	 Hộp đế nổi cho mặt nạ 1,2 port chữ nhật, 120 x 70 x 35mm

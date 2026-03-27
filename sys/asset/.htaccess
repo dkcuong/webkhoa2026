@@ -1,0 +1,5 @@
+<Files ~ "^.*\.([Pp][Hh][Pp])">
+ Order allow,deny
+ Deny from all
+ Satisfy All
+</Files>

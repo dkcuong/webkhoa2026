@@ -1,0 +1,130 @@
+id	SG1016D	tên sp	 Giá 	Danh mục SP	Hãng	New	sp bán chạy	SP đặc trưng
+1	Vigor2926	Bộ định tuyến Router cân bằng tải Vigor2926	 3,190,000 	Modem Router	DrayTek			x
+2	Vigor2927	Bộ định tuyến Router cân bằng tải Vigor2927	 3,950,000 	Modem Router	DrayTek		x	
+3	Vigor3220	Bộ định tuyến Router cân bằng tải Vigor3220	 6,950,000 	Modem Router	DrayTek			
+4	Vigor2962	Bộ định tuyến Router cân bằng tải Vigor2962	 7,790,000 	Modem Router	DrayTek			
+5	Vigor1000B	Bộ định tuyến Router cân bằng tải Vigor1000B	 12,550,000 	Modem Router	DrayTek			
+6	Vigor3910	Bộ định tuyến Router cân bằng tải Vigor3910	 18,850,000 	Modem Router	DrayTek			
+7	G1282	Bộ chia mạng VigorSwitch G1282	 4,250,000 	Switch Mạng	DrayTek			
+8	G2280x	Bộ chia mạng VigorSwitch G2280x	 6,490,000 	Switch Mạng	DrayTek			
+9	P2100	Bộ chia mạng VigorSwitch P2100	 3,790,000 	Switch Mạng	DrayTek			
+10	G1080	Bộ chia mạng VigorSwitch G1080	 1,060,000 	Switch Mạng	DrayTek			
+11	 RG-EW1800GX PRO	 Router WiFi 6 RG-EW1800GX PRO	 1,380,000 	 Thiết Bị WiFi 	Ruijie	x		
+12	RG-RAP2200E	Bộ phát Wifi RUIJIE REYEE RG-RAP2200(E)	 1,380,000 	 Thiết Bị WiFi 	Ruijie			
+13	CBS110-8T-D-EU	Switch Cisco CBS110-8T-D-EU , Unmanaged Switch		Switch Mạng	Cisco			
+14	CBS110-24T-EU	Switch Cisco CBS110-24T-EU , Unmanaged Switch		Switch Mạng	Cisco			
+15	CBS250-8T-E-2G-EU	Switch Cisco CBS250-8T-E-2G-EU  Layer 2, Managed Switch		Switch Mạng	Cisco			
+16	CBS250-16T-2G-EU	Switch Cisco CBS250-16T-2G-EU Layer 2, Managed Switch		Switch Mạng	Cisco			
+17	CBS250-24T-4G-EU	Switch Cisco CBS250-24T-4G-EU Layer 2, Managed Switch		Switch Mạng	Cisco			
+18	CBS250-48T-4G-EU	Switch Cisco Business CBS250-48T-4G-EU Layer 2, Managed Switch		Switch Mạng	Cisco			
+19	CBS250-8P-E-2G-EU	Switch Cisco CBS250-8P-E-2G-EU Layer 2, Managed Switch		Switch Mạng	Cisco			
+20	CBS250-24P-4G-EU	Switch Cisco CBS250-24P-4G-EU Layer 2, Managed Switch		Switch Mạng	Cisco			
+21	CBS250-24T-4X-EU	Switch Cisco CBS250-24T-4X-EU Layer 2, Managed Switch		Switch Mạng	Cisco			
+22	CBS250-48T-4X-EU	Switch Cisco CBS250-48T-4X-EU  Layer 2, Managed Switch		Switch Mạng	Cisco			
+23	CBS350-24T-4G-EU	Switch Cisco CBS350-24T-4G-EU Layer 3, Managed Switch		Switch Mạng	Cisco			
+24	C1000-24T-4G-L	Switch Cisco C1000-24T-4G-L  Layer 2, Managed Switch		Switch Mạng	Cisco			
+25	RB1100AHx4	Bộ định tuyến Router Cân bằng tải Mikrotik RB1100AHx4	 8,360,000 	Thiết Bị WiFi	Mikrotik			
+26	RB4011iGS+RM	Bộ định tuyến Router cân bằng tải MikroTik RB4011iGS+RM	 5,980,000 	Modem Router	Mikrotik			
+27	RB750GR3 	Bộ định tuyến Router cân bằng tải MikroTik RB750GR3 	 1,690,000 	Modem Router	Mikrotik			
+28	RB2011UiAS-IN	Bộ định tuyến Router cân bằng tải MikroTik RB2011UiAS-IN	 3,250,000 	Modem Router	Mikrotik			
+29	RB2011UiAS-RM	Bộ định tuyến Mikrotik RB2011UiAS-RM	 3,290,000 	Modem Router	Mikrotik			
+30	RB3011UiAS-RM	Bộ định tuyến Mikrotik RB3011UiAS-RM	 4,850,000 	Modem Router	Mikrotik			
+31	YTPS-G35-20LD	Module quang 1.25G Single Mode YTPS-G35-20LD (1 sợi quang A)	 175,000 	Cáp Quang và Phụ Kiện	Wintop
+32	YTPS-G53-20LD	Module quang SFP 1.25G  Single Mode  YTPS-G53-20LD (1 sợi quang B)	 175,000 	Cáp Quang và Phụ Kiện	Wintop
+33	YTPD-G39-20LD	Module quang SFP 1.25G  Single Mode YTPD-G39-20LD (2 sợi quang)	 175,000 	Cáp Quang và Phụ Kiện	Wintop
+34	YTPS-E35-20LD	Module quang 100Mb Single Mode YTPS-E35-20LD (1 sợi quang A)	 165,000 	Cáp Quang và Phụ Kiện	Wintop
+35	YTPS-E53-20LD	Module quang SFP 100Mb Single Mode YTPS-E53-20LD (1 sợi quang B)	 165,000 	Cáp Quang và Phụ Kiện	Wintop
+36	YTPD-E39-20LD	Module quang SFP 100Mb Single Mode YTPD-E39-20LD (2 sợi quang)	 165,000 	Cáp Quang và Phụ Kiện	Wintop
+37	SCSCSimPlex	Dây nhảy quang SC-SC đơn, SM, 3M	 22,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+38	SCSCDuPlex	Dây nhảy quang SC-SC đôi, SM, 3M	 43,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+39	SCLCSimPlex	Dây nhảy quang SC-LC đơn, SM, 3M	 22,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+40	SCLCDuPlex	Dây nhảy quang SC-LC đôi, SM, 3M	 43,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+41	LCLCSimPlex	Dây nhảy quang LC-LC đơn, SM, 3M	 22,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+42	LCLCDuPlex	Dây nhảy quang LC-LC đôi, SM, 3M	 43,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+43	SCSCSimPlexOM2	Dây nhảy quang SC-SC đôi, OM2, 3M	 55,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+44	SCSCDuPlexOM2	Dây nhảy quang SC-LC đôi, OM2, 3M	 55,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+45	SCLCSimPlexOM2	Dây nhảy quang LC-LC đôi, OM2, 3M	 55,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+46	SCLCDuPlexOM3	Dây nhảy quang SC-SC đôi, OM3, 3M	 59,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+47	LCLCSimPlexOM3	Dây nhảy quang SC-LC đôi, OM3, 3M	 59,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+48	LCLCDuPlexOM3	Dây nhảy quang LC-LC đôi, OM3, 3M	 59,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+49	BT-950GS-20	Bộ chuyển đổi quang điện Gigabit B&TON BT-950GS-20, 2 sợi quang	 305,000 	Cáp Quang và Phụ Kiện	B&Ton
+50	BT-950GS-20A	Bộ chuyển đổi quang điện Gigabit B&TON BT-950GS-20A , 1 sợi quang (Đầu A)	 305,000 	Cáp Quang và Phụ Kiện	B&Ton
+51	BT-950GS-20B	Bộ chuyển đổi quang điện Gigabit B&TON BT-950GS-20B, 1 sợi quang (Đầu B)	 325,000 	Cáp Quang và Phụ Kiện	B&Ton
+52	BT-950SM-25	Bộ chuyển đổi quang điện 100Mb B&TON BT-950SM-25  , 2 sợi quang	 215,000 	Cáp Quang và Phụ Kiện	B&Ton		x
+53	BT-950SM-25A	Bộ chuyển đổi quang điện 100Mb  B&TON BT-950SM-25A , 1 sợi quang (Đầu A)	 215,000 	Cáp Quang và Phụ Kiện	B&Ton
+54	BT-950SM-25B	Bộ chuyển đổi quang điện 100Mb  B&TON BT-950SM-25B , 1 sợi quang (Đầu B)	 215,000 	Cáp Quang và Phụ Kiện	B&Ton
+55	YT-8110SA-11-20	Bộ chuyển đổi quang điện 100Mb WINTOP YT-8110SA-11-20  , 2 sợi quang	 275,000 	Cáp Quang và Phụ Kiện	Wintop
+56	YT-8110SB-11-20A	Bộ chuyển đổi quang điện 100Mb WINTOP YT-8110SB-11-20A , 1 sợi quang (Đầu A)	 275,000 	Cáp Quang và Phụ Kiện	Wintop
+57	YT-8110SB-11-20B	Bộ chuyển đổi quang điện 100Mb  WINTOP YT-8110SB-11-20B , 1 sợi quang (Đầu B)	 275,000 	Cáp Quang và Phụ Kiện	Wintop
+58	YT-8110GSA-11-20-AS	Bộ chuyển đổi quang điện Gigabit WINTOP YT-8110GSA-11-20-AS, 2 sợi quang	 355,000 	Cáp Quang và Phụ Kiện	Wintop
+59	YT-8110GSB-11-20A-AS	Bộ chuyển đổi quang điện Gigabit WINTOP YT-8110GSB-11-20A-AS , 1 sợi quang (Đầu A)	 355,000 	Cáp Quang và Phụ Kiện	Wintop
+60	YT-8110GSB-11-20B-AS	Bộ chuyển đổi quang điện Gigabit WINTOP YT-8110GSB-11-20A-AS , 1 sợi quang (Đầu B)	 355,000 	Cáp Quang và Phụ Kiện	Wintop
+61	L300	Bộ thu phát sóng 4G APTEK L300	 1,430,000 	Thiết bị 3G/4G/5G	APTek
+62	PoE48Ge	Thiết bị cung cấp nguồn PoE Giagabit APTEK AP-POE48-GE	 185,000 	Switch Mạng	APTek			
+63	SF1042P	Bộ chia mạng PoE 4 cổng 100Mb APTEK SF1042P	 475,000 	Switch Mạng	APTek			
+64	SF1052P	Bộ chia mạng PoE 5 cổng  100Mb APTEK SF1052P	 485,000 	Switch Mạng	APTek			
+65	SF1082FP	Bộ chia mạng PoE 8 cổng 100Mb APTEK SF1082FP	 645,000 	Switch Mạng	APTek			
+66	SF1082P	Bộ chia mạng PoE 8 cổng 100Mb  APTEK SF1082P	 745,000 	Switch Mạng	APTek			x
+67	SF1163P	Bộ chia mạng PoE 16 cổng 100Mb APTEK SF1163P	 2,080,000 	Switch Mạng	APTek			
+68	SG2082P	Bộ chia mạng PoE 8 cổng Giagabit Manager  APTEK SG2082P	 3,040,000 	Switch Mạng	APTek			
+69	SG2164P	Bộ chia mạng PoE 16 cổng Giagabit Manager  APTEK SG2164P	 4,680,000 	Switch Mạng	APTek			
+70	DauCat51501-88052	Đầu mạng RJ45 DINTEK UTP Cat.5e (1501-88052)	 325,000 	Cáp Mạng và Phụ Kiện	DinTek			
+71	DauCat61501-88027	Đầu mạng RJ45 DINTEK UTP Cat.6 (1501-88027)	 550,000 	Cáp Mạng và Phụ Kiện	DinTek			
+72	Kem6102-01002CH	Kèm bấm mạng DinTek 3 in 1 cho Cat5, Cat6, RJ11	 595,000 	Cáp Mạng và Phụ Kiện	DinTek		x	
+73	DCNHAN6103-01001	Punch down tool – dụng cụ nhấn cáp DinTek	 489,000 	Cáp Mạng và Phụ Kiện	DinTek			
+74	PPCat51402-03019	Patch Panel DinTek Cat.5e UTP 24P (1402-03019)	 845,000 	Cáp Mạng và Phụ Kiện	DinTek			
+75	PPCAT61402-04011	Patch Panel DinTek Cat.6UTP 24P (1402-04011)	 1,595,000 	Cáp Mạng và Phụ Kiện	DinTek			
+76	ODF4FO	Hộp phối quang ODF dùng trong nhà 4FO FTTH	 85,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+77	ODF8FO	Hộp phối quang ODF dùng trong nhà 8FO FTTH	 145,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+78	ODF24FO	Hộp phối quang ODF dùng trong nhà 24FO FTTH	 649,000 	Cáp Quang và Phụ Kiện	Phụ kiện			
+79	ACPRO	Bộ phát wifi UniFi UAP AC Pro	 3,890,000 	Thiết Bị WiFi	UniFi			x
+80	U6LITE	Bộ phát UniFi  U6 Lite - WiFi 6 chuẩn AX, tốc độ 1501Mbps	 3,050,000 	Thiết Bị WiFi	UniFi			
+81	U6LR	Bộ phát Ubiquiti UniFi U6 LR - WiFi 6 chuẩn AX, tốc độ 3.0 Gbps	 5,150,000 	Thiết Bị WiFi	UniFi			
+82	Cat5utpcommscope	 Cáp mạng Cat5eUTP  COMMSCOPE P/N: 6-219590-2	 2,180,000 	Cáp Mạng và Phụ Kiện	Commscope			
+83	Cat5ftpcommscope	Cáp mạng chống nhiễu Cat5FTP  COMMSCOPE P/N: 219413-2	 3,135,000 	Cáp Mạng và Phụ Kiện	Commscope			
+84	Cat6utpcommscope	 Cáp mạng Cat6UTP  COMMSCOPE P/N: 1427254-6	 2,980,000 	Cáp Mạng và Phụ Kiện	Commscope		x	x
+85	Daucat5AMP	Đầu bấm mạng Cat5 Commscope P/N: 5-554720-3 	 475,000 	Cáp Mạng và Phụ Kiện	Commscope			
+86	Daucat6AMP	Đầu bấm mạng Cat6 Commscope P/N: 2111989-3	 1,815,000 	Cáp Mạng và Phụ Kiện	Commscope			
+87	Cat5UCCA	DVCOM Cáp mạng  Cat.5e - Hợp kim nhôm (CCA)	 735,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+88	Cat5FCCAtreo	DVCOM Cáp mạng chống nhiễu Cat.5FTP - Hợp kim nhôm (CCA)	 1,080,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+89	Cat5UCU	DVCOM Cáp mạng  Cat.5e -  Đồng nguyên chất	 2,035,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+90	Cat5UCUtreo	DVCOM Cáp mạng Cat.5e treo ngoài trời - Đồng nguyên chất	 2,495,000 	Cáp Mạng và Phụ Kiện	Dvcom	x		
+91	Cat6UCCA	DVCOM Cáp mạng  Cat.6UTP - Hợp kim nhôm (CCA)	 950,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+92	Cat6CCAtreo	DVCOM Cáp mạng Cat.6UTP treo ngoài trời - Hợp kim nhôm (CCA)	 1,450,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+93	Cat6UCU	DVCOM Cáp mạng  Cat.6UTP -  Đồng nguyên chất	 2,485,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+94	Cat6UCUtreo	DVCOM Cáp mạng Cat.6UTP treo ngoài trời - Đồng nguyên chất	 3,040,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+95	URG61lop100	Cáp đồng trục RG6 UNISAT 1 lớp bạc, cuộn 100m	 375,000 	Cáp Đồng Trục	Unisat			
+96	URG62C100	Cáp đồng trục kèm nguồn RG6 + 2C UNISAT, cuộn 100m	 585,000 	Cáp Đồng Trục	Unisat			
+97	URG61lop305	Cáp đồng trục RG6 UNISAT 1 lớp bạc, cuộn 305m	 965,000 	Cáp Đồng Trục	Unisat			
+98	URG62Lop305	Cáp đồng trục RG6 UNISAT 2 lớp bạc chống nhiễu, cuộn 305m	 1,330,000 	Cáp Đồng Trục	Unisat	x		
+99	URG62C305	Cáp đồng trục kèm nguồn RG6 + 2C UNISAT, cuộn 305m	 1,630,000 	Cáp Đồng Trục	Unisat			
+100	V2927Fac	Router quang trực tiếp cân bằng tải Vigor2927Fac	 4,750,000 	Modem Router	DrayTek			
+101	Archer C50	Router Wi-Fi Băng Tần Kép AC1200  TP-LINK Archer C50	 450,000 	Modem Router	TPLink			
+102	EAP245	Access Point Wi-Fi Gắn Trần Gigabit AC1750 MU-MIMO EAP245	 1,530,000 	Thiết Bị WiFi	TPLink			
+103	 DecoE4_3P	Bộ phát wifi mesh TP-Link Deco E4 (3-Pack)	 1,880,000 	Thiết Bị WiFi	TPLink	x		
+104	TL-WR 841N	Router Wi-Fi Chuẩn N Tốc Độ 300Mbps TL-WR 841N	 285,000 	Thiết Bị WiFi	TPLink			
+105	SF1005D	Bộ chia mạng 5 cổng 100Mpbs TPLINK SF1005D	 158,000 	Switch Mạng	TPLink			
+106	TL-SG1008D	Bộ chia mạng 8 cổng Gigabit TL-SG1008D	 495,000 	Switch Mạng	TPLink			
+107	TL_SG1016D	Bộ chia mạng 16 cổng Gigabit TL-SG1016D	 1,260,000 	Switch Mạng	TPLink			
+108	TL-SG1024D	Bộ chia mạng 24 cổng Gigabit TL-SG1024D	 1,650,000 	Switch Mạng	TPLink			
+109	Cat5FCUDVC	DVCOM Cáp mạng  chống nhiễu Cat.5eFTP -  Đồng nguyên chất	 2,340,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+110	Cat6FCUDVC	DVCOM Cáp mạng  chống nhiễu Cat.6FTP -  Đồng nguyên chất	 2,915,000 	Cáp Mạng và Phụ Kiện	Dvcom			
+111	TL_SF1008D	Bộ chia mạng 8 cổng 100Mb TL-SF1008D	 185,000 	Switch Mạng	TPLink			
+112	ACherC64	Router Wi-Fi Băng Tần Kép AC1200  TP-LINK Archer C64	 685,000 	Modem Router	TPLink			
+113	ACherC24	Router Wi-Fi Băng Tần Kép AC750  TP-LINK Archer C24	 410,000 	Modem Router	TPLink			
+114	ACherC64	Router Wi-Fi Băng Tần Kép AC1200  TP-LINK Archer C6	 835,000 	Modem Router	TPLink			
+115	ACherAX10	Router Wi-Fi 6 Băng Tần Kép AC5200  TP-LINK Archer AX10	 1,215,000 	Modem Router	TPLink			
+116	TL_MR6400	Bộ thu phát sóng 4G TPLINK TL_MR6400	 1,190,000 	Thiết bị 3G/4G/5G	TPLink			
+117	AP225	Thiết bị phát sóng wifi Aruba AP-225 Like New		Thiết Bị WiFi	Phụ kiện			
+118	AP325	Thiết bị phát sóng wifi Aruba AP-325 Like New		Thiết Bị WiFi	Phụ kiện			
+119	Mat1Pvuong	Mặt nạ 1 port, hình vuông có nắp che  85 x 85 x 8.0mm 	 23,000 	Cáp Mạng và Phụ Kiện	Dvcom
+120	Mat2Pvuong	Mặt nạ 2 port, hình vuông có nắp che  85 x 85 x 8.0mm 	 23,000 	Cáp Mạng và Phụ Kiện	Dvcom
+121	Mat1pchunhat	Mặt nạ 1 port, hình chữ nhật có nắp che 70 x 120 x 5.0mm	 20,000 	Cáp Mạng và Phụ Kiện	Dvcom
+122	Mat2pchunhat	Mặt nạ 2 port,  hình chữ nhật có nắp che 70 x 120 x 5.0mm	 20,000 	Cáp Mạng và Phụ Kiện	Dvcom
+123	OcamCat5den	Ổ cắm CAT.5 màu đen	 35,000 	Cáp Mạng và Phụ Kiện	Dvcom
+124	OcamCat5trang	Ổ cắm CAT.5 màu trắng	 35,000 	Cáp Mạng và Phụ Kiện	Dvcom
+125	OcamCat6den	Ổ cắm CAT.6 màu đen	 45,000 	Cáp Mạng và Phụ Kiện	Dvcom
+126	OcamCat6trăng	Ổ cắm CAT.6 màu trắng	 45,000 	Cáp Mạng và Phụ Kiện	Dvcom
+127	PatchPanel	Patch panel 24 Port rỗng 19" rack mount	 495,000 	Cáp Mạng và Phụ Kiện	Dvcom
+128	Denoi	Hộp đế nổi	 7,500 	Cáp Mạng và Phụ Kiện	Dvcom
+

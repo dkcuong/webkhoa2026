@@ -1,0 +1,7 @@
+.collection-title {
+    margin-top: 30px;
+}
+
+.collection-title a:hover {
+    color: rgb(0, 159, 233);
+}
